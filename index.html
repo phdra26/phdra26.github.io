@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>포항 배달라이더협회 안내</title>
-  <meta name="description" content="포항 배달라이더협회 정회원 9가지 혜택, 회비 안내(가입비 1만 원 · 월 1.6만 원), 현장 활동 소식과 언론 보도, 가입 신청을 한눈에 확인하세요." />
+  <meta name="description" content="포항 배달라이더협회 정회원 9가지 혜택과 적립공제 · 비상금고 · 여가활동 지원, 회비 안내(가입비 1만 원 · 월 1.6만 원), 현장 활동 소식과 언론 보도, 가입 신청을 한눈에 확인하세요." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="포항 배달라이더협회 정회원 안내 · 가입" />
-  <meta property="og:description" content="정회원 9가지 혜택, 회비 안내, 활동 소식 · 언론 보도, 정회원 가입 신청까지 한 번에 확인하세요." />
+  <meta property="og:description" content="정회원 9가지 혜택과 적립공제 · 비상금고 · 여가활동 지원, 회비 안내, 활동 소식 · 언론 보도, 정회원 가입 신청까지 한 번에 확인하세요." />
   <meta property="og:image" content="https://phdra26.github.io/logo-original.jpg" />
   <meta property="og:url" content="https://phdra26.github.io/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="포항 배달라이더협회 정회원 안내 · 가입" />
-  <meta name="twitter:description" content="정회원 9가지 혜택, 회비 안내, 활동 소식 · 언론 보도, 정회원 가입 신청까지 한 번에 확인하세요." />
+  <meta name="twitter:description" content="정회원 9가지 혜택과 적립공제 · 비상금고 · 여가활동 지원, 회비 안내, 활동 소식 · 언론 보도, 정회원 가입 신청까지 한 번에 확인하세요." />
   <style>
     :root {
       --navy: #0F2342;
@@ -289,6 +289,10 @@
       .grid-2 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+
+      .grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
     }
 
     .card {
@@ -375,6 +379,62 @@
       border-color: var(--gold);
       background: var(--gold);
       color: #09172D;
+    }
+
+    /* Extra benefits (적립공제 · 비상금고 · 여가 지원) */
+    .extra-card {
+      border-color: rgba(217, 164, 65, 0.45);
+      background: linear-gradient(180deg, var(--surface) 0%, var(--gold-soft) 100%);
+    }
+
+    .e-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .e-ico {
+      flex: 0 0 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--navy);
+      color: var(--gold-bright);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .e-ico {
+        background: var(--gold-bright);
+        color: #09172D;
+      }
+    }
+
+    .e-top .b-title {
+      margin: 0;
+    }
+
+    .e-value {
+      margin: 1px 0 0;
+      font-family: "JetBrains Mono", "Pretendard", sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--gold);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .e-value {
+        color: var(--gold-bright);
+      }
+    }
+
+    .e-note {
+      margin: 6px 0 0;
+      font-size: 12px;
+      color: var(--text-muted);
     }
 
     /* Fee & FAQ */
@@ -940,6 +1000,51 @@
           <span class="b-check">체크</span>
         </div>
       </div>
+
+      <div class="sec-head" style="margin-top: 18px;">
+        <h2 class="sec-title">추가 혜택 · 적립 · 여가 지원</h2>
+        <span class="interest-pill">9가지 혜택과 별도 운영</span>
+      </div>
+      <div class="grid grid-3" id="extra-grid">
+        <div class="card extra-card">
+          <div class="e-top">
+            <div class="e-ico">💰</div>
+            <div>
+              <p class="b-title">적립공제</p>
+              <p class="e-value">월 5~20만 원 적립</p>
+            </div>
+          </div>
+          <p class="b-desc">3년 적립 시 월납입금 1회분 + 축하금, 5년 적립 시 월납입금 3회분 + 축하금을 더해 드립니다.</p>
+        </div>
+
+        <div class="card extra-card">
+          <div class="e-top">
+            <div class="e-ico">🔐</div>
+            <div>
+              <p class="b-title">비상금고</p>
+              <p class="e-value">100만 원 비상금</p>
+            </div>
+          </div>
+          <p class="b-desc">회원 90만 원 납부 + 풀빵 10만 원 지원으로 100만 원 비상금을 만드는 프로그램입니다.</p>
+          <p class="e-note">* 현재는 운영하지 않음 · 수시 운영</p>
+        </div>
+
+        <div class="card extra-card">
+          <div class="e-top">
+            <div class="e-ico">🌴</div>
+            <div>
+              <p class="b-title">여가활동 지원</p>
+              <p class="e-value">1인당 20만 원</p>
+            </div>
+          </div>
+          <p class="b-desc">2026년 상·하반기 여가활동을 지원하고, 소모임 사업비와 매니저 활동비도 함께 지원합니다.</p>
+        </div>
+      </div>
+
+      <div class="note-box" style="margin-top: 12px;">
+        <strong>추가 혜택은 이렇게 운영됩니다</strong>
+        위 9가지 정회원 혜택과 별도로 운영되는 프로그램입니다. 비상금고는 현재 운영하지 않고 수시로 운영하며, 적립공제와 여가활동 지원의 신청 시기·대상은 협회 공지(네이버 카페 · 인스타그램)로 안내드립니다.
+      </div>
     </section>
 
     <!-- Tab 2: Fees & FAQ -->
@@ -980,6 +1085,10 @@
           <div class="faq-item">
             <button class="faq-q" type="button">Q. 가입비 환불이나 탈퇴 절차가 궁금해요.</button>
             <div class="faq-a">탈퇴 및 회비 관련 문의는 네이버 카페 또는 인스타그램 DM(@phdra26)으로 연락 주시면 협회 정관 기준에 따라 안내해 드립니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Q. 적립공제 · 비상금고 · 여가활동 지원은 어떻게 이용하나요?</button>
+            <div class="faq-a">적립공제는 월 5~20만 원을 3년 또는 5년 적립하고, 3년 적립 시 월납입금 1회분, 5년 적립 시 3회분에 축하금을 더해 받는 방식입니다. 비상금고는 회원 90만 원 납부에 풀빵 10만 원 지원을 더해 100만 원 비상금을 만드는 프로그램으로, 현재는 운영하지 않고 수시로 운영합니다. 여가활동 지원은 1인당 20만 원을 2026년 상·하반기에 지원하며 소모임 사업비·매니저 활동비도 함께 챙깁니다. 신청 시기와 대상은 협회 공지로 안내드립니다.</div>
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">Q. 포항에서 안전교육도 받을 수 있나요?</button>
@@ -1302,7 +1411,7 @@
       if (shareBtn) {
         shareBtn.addEventListener("click", function () {
           var picked = getSelectedLabels();
-          var shareText = "포항 배달라이더협회 정회원 9가지 혜택 · 회비 · 활동 소식 한눈에 보기\n정회원 가입: https://forms.gle/fjiq39TXG8zCv5Zh7";
+          var shareText = "포항 배달라이더협회 정회원 9가지 혜택 · 적립공제·비상금고·여가 지원 · 회비 안내 한눈에 보기\n정회원 가입: https://forms.gle/fjiq39TXG8zCv5Zh7";
           if (picked.length > 0 && picked.length < 9) {
             shareText = "관심 혜택(" + picked.join(", ") + ") 포함 · " + shareText;
           }
