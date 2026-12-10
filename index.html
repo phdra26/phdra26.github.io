@@ -939,9 +939,11 @@
 
     .footer-logo {
       flex: 0 0 auto;
-      width: 46px;
-      height: 46px;
-      border-radius: 12px;
+      width: 72px;
+      height: 72px;
+      box-sizing: border-box;
+      padding: 3px;
+      border-radius: 14px;
       overflow: hidden;
       border: 1px solid rgba(242, 193, 78, 0.45);
       background: #FFFFFF;
@@ -950,7 +952,8 @@
     .footer-logo img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
+      object-position: center;
       display: block;
     }
 
@@ -1692,7 +1695,7 @@
     <footer class="site-footer" aria-labelledby="site-footer-title">
       <div class="footer-brand">
         <div class="footer-logo">
-          <img src="logo-original.jpg" alt="포항 배달라이더협회 로고" loading="lazy" />
+          <img src="logo-square.jpg" alt="포항 배달라이더협회 로고" loading="lazy" width="72" height="72" />
         </div>
         <div class="footer-brand-text">
           <p class="footer-name" id="site-footer-title">배달라이더협회</p>
