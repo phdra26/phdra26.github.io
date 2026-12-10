@@ -1713,8 +1713,19 @@
     .hm-shot img {
       display: block;
       width: 100%;
-      height: 198px;
+      height: auto;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
+    }
+
+    .hm-shot--wide {
+      grid-column: 1 / -1;
+    }
+
+    .hm-shot--wide img {
+      aspect-ratio: 1100 / 508;
+      object-fit: contain;
+      background: var(--surface-muted);
     }
 
     .hm-shot figcaption {
@@ -1794,10 +1805,6 @@
 
       .hm-stat-num {
         font-size: 15px;
-      }
-
-      .hm-shot img {
-        height: 182px;
       }
 
       .hm-table,
@@ -2134,7 +2141,7 @@
           <p class="hm-value-desc">지역 음식점이 정성껏 준비한 음식을 라이더가 그대로 받아 전합니다. 가게의 나눔이 한 끼 식사로 이어집니다.</p>
         </div>
         <div class="hm-value">
-          <div class="hm-value-ico">🚪</div>
+          <div class="hm-value-ico">🏠</div>
           <p class="hm-value-title">배달에서 안부까지</p>
           <p class="hm-value-desc">문 앞에 두고 오는 배달이 아니라, 문을 두드려 얼굴을 뵙고 안부를 여쭙니다. 그 짧은 시간이 하루의 안부가 됩니다.</p>
         </div>
@@ -2383,7 +2390,7 @@
           </a>
           <figcaption>대잠 밥플릭스 앞, 정기 배송 출발</figcaption>
         </figure>
-        <figure class="hm-shot">
+        <figure class="hm-shot hm-shot--wide">
           <a href="assets/happy-meal/04-loading.jpg" target="_blank" rel="noopener">
             <img src="assets/happy-meal/04-loading.jpg" alt="후원 음식 상차를 마치고 함께한 행복한끼 배달팀" width="1100" height="508" loading="lazy" />
           </a>
@@ -2391,25 +2398,25 @@
         </figure>
         <figure class="hm-shot">
           <a href="assets/happy-meal/05-door-delivery.jpg" target="_blank" rel="noopener">
-            <img src="assets/happy-meal/05-door-delivery.jpg" alt="가정 문 앞에서 어르신께 도시락을 전달하는 라이더" width="900" height="1200" loading="lazy" />
+            <img src="assets/happy-meal/05-door-delivery.jpg" alt="가정 문 앞에서 어르신께 도시락을 전달하는 라이더" width="1000" height="750" loading="lazy" />
           </a>
           <figcaption>가정 방문 도시락 전달 및 어르신 안부 확인</figcaption>
         </figure>
         <figure class="hm-shot">
           <a href="assets/happy-meal/06-door-check.jpg" target="_blank" rel="noopener">
-            <img src="assets/happy-meal/06-door-check.jpg" alt="문 앞에서 도시락을 전하며 안부를 여쭙는 라이더" width="900" height="1200" loading="lazy" />
+            <img src="assets/happy-meal/06-door-check.jpg" alt="문 앞에서 도시락을 전하며 안부를 여쭙는 라이더" width="1000" height="750" loading="lazy" />
           </a>
           <figcaption>문 앞에서 도시락 전하고 안부 인사</figcaption>
         </figure>
         <figure class="hm-shot">
           <a href="assets/happy-meal/07-hand-off.jpg" target="_blank" rel="noopener">
-            <img src="assets/happy-meal/07-hand-off.jpg" alt="도시락을 전달하며 배송 내용을 확인하는 라이더" width="900" height="1200" loading="lazy" />
+            <img src="assets/happy-meal/07-hand-off.jpg" alt="도시락을 전달하며 배송 내용을 확인하는 라이더" width="1000" height="750" loading="lazy" />
           </a>
           <figcaption>도시락 전달과 배송 확인</figcaption>
         </figure>
         <figure class="hm-shot">
           <a href="assets/happy-meal/08-call-door.jpg" target="_blank" rel="noopener">
-            <img src="assets/happy-meal/08-call-door.jpg" alt="한 분도 빠지지 않도록 문 앞까지 찾아간 라이더" width="900" height="1200" loading="lazy" />
+            <img src="assets/happy-meal/08-call-door.jpg" alt="한 분도 빠지지 않도록 문 앞까지 찾아간 라이더" width="1000" height="750" loading="lazy" />
           </a>
           <figcaption>한 분도 빠지지 않도록 문 앞까지</figcaption>
         </figure>
