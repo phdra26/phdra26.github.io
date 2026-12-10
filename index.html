@@ -99,7 +99,7 @@
     .wrap {
       max-width: 920px;
       margin: 0 auto;
-      padding: 16px 16px calc(98px + env(safe-area-inset-bottom));
+      padding: 16px 16px calc(124px + env(safe-area-inset-bottom));
     }
 
     /* Hero Banner */
@@ -918,6 +918,362 @@
       color: var(--gold-bright);
       margin-left: 4px;
     }
+
+    /* Site Footer */
+    .site-footer {
+      margin-top: 26px;
+      padding: 20px 18px calc(16px + env(safe-area-inset-bottom));
+      background: linear-gradient(155deg, var(--navy-deep) 0%, var(--navy) 60%, var(--navy-soft) 100%);
+      color: #E7EDF7;
+      border: 1px solid rgba(242, 193, 78, 0.34);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      word-break: keep-all;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .footer-logo {
+      flex: 0 0 auto;
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid rgba(242, 193, 78, 0.45);
+      background: #FFFFFF;
+    }
+
+    .footer-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .footer-name {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      color: #FFFFFF;
+      letter-spacing: -0.01em;
+    }
+
+    .footer-sub {
+      margin: 3px 0 0;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--gold-bright);
+    }
+
+    .footer-desc {
+      margin: 8px 0 0;
+      font-size: 13px;
+      line-height: 1.6;
+      color: rgba(231, 237, 247, 0.76);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px 14px;
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(242, 193, 78, 0.22);
+    }
+
+    .footer-col-wide {
+      grid-column: 1 / -1;
+    }
+
+    .footer-head {
+      margin: 0 0 8px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: var(--gold-bright);
+    }
+
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 7px;
+    }
+
+    .footer-list li {
+      margin: 0;
+    }
+
+    .footer-list a,
+    .footer-list button {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      padding: 0;
+      border: 0;
+      background: none;
+      font-family: inherit;
+      font-size: 13px;
+      line-height: 1.45;
+      color: #DCE6F5;
+      text-decoration: none;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .footer-text {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #DCE6F5;
+    }
+
+    .footer-list a:hover,
+    .footer-list button:hover {
+      color: var(--gold-bright);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .footer-list a:focus-visible,
+    .footer-list button:focus-visible {
+      outline: 2px solid var(--gold-bright);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 14px;
+      margin-top: 16px;
+      padding-top: 13px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 11.5px;
+      color: rgba(231, 237, 247, 0.55);
+    }
+
+    .footer-bottom button {
+      color: rgba(231, 237, 247, 0.8);
+      background: none;
+      border: 0;
+      padding: 0;
+      font-family: inherit;
+      font-size: 11.5px;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .footer-bottom button:hover {
+      color: var(--gold-bright);
+      text-decoration: underline;
+    }
+
+    @media (min-width: 680px) {
+      .footer-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+      }
+
+      .footer-col-wide {
+        grid-column: auto;
+      }
+    }
+
+    /* Modals */
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal[hidden] {
+      display: none;
+    }
+
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(6, 14, 28, 0.62);
+      -webkit-backdrop-filter: blur(2px);
+      backdrop-filter: blur(2px);
+    }
+
+    .modal-box {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 560px;
+      max-height: min(86vh, 720px);
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
+      overflow: hidden;
+    }
+
+    .modal-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 15px 18px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+      border-bottom: 1px solid rgba(242, 193, 78, 0.35);
+    }
+
+    .modal-head h2 {
+      margin: 0;
+      font-size: 16.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .modal-close {
+      flex: 0 0 auto;
+      appearance: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      border: 1px solid rgba(242, 193, 78, 0.5);
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--gold-bright);
+      font-family: inherit;
+      font-size: 14px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      background: rgba(242, 193, 78, 0.18);
+    }
+
+    .modal-body {
+      padding: 16px 18px calc(20px + env(safe-area-inset-bottom));
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      font-size: 14px;
+      line-height: 1.72;
+      word-break: keep-all;
+    }
+
+    .modal-body p {
+      margin: 0 0 10px;
+    }
+
+    .modal-body h3 {
+      margin: 16px 0 6px;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .modal-body h3:first-child {
+      margin-top: 0;
+    }
+
+    .modal-body ul {
+      margin: 0 0 10px;
+      padding-left: 18px;
+    }
+
+    .modal-body li {
+      margin-bottom: 6px;
+    }
+
+    .modal-body a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-all;
+    }
+
+    .modal-meta {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .modal-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 200px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--gold);
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+      color: #FFFFFF !important;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none !important;
+    }
+
+    .modal-sub {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1 1 140px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-muted);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .modal-body h3 {
+        color: var(--gold-bright);
+      }
+
+      .modal-body a {
+        color: var(--gold-bright);
+      }
+    }
+
+    @media (max-width: 520px) {
+      .modal {
+        align-items: flex-end;
+        padding: 0;
+      }
+
+      .modal-box {
+        max-width: none;
+        max-height: 88vh;
+        border-radius: 18px 18px 0 0;
+        border-bottom: 0;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1332,6 +1688,54 @@
         </a>
       </div>
     </section>
+
+    <footer class="site-footer" aria-labelledby="site-footer-title">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="logo-original.jpg" alt="포항 배달라이더협회 로고" loading="lazy" />
+        </div>
+        <div class="footer-brand-text">
+          <p class="footer-name" id="site-footer-title">배달라이더협회</p>
+          <p class="footer-sub">포항 배달라이더협회 · 창립 2026.05.26</p>
+          <p class="footer-desc">지역 배달라이더의 권익 보호와 안전한 배달 문화를 함께 만드는 비영리 자율단체입니다.</p>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-head">협회 안내</p>
+          <ul class="footer-list">
+            <li><button type="button" data-modal-open="about">협회 소개</button></li>
+            <li><button type="button" data-tab-jump="benefits">정회원 9가지 혜택</button></li>
+            <li><button type="button" data-tab-jump="fees">회비 · FAQ</button></li>
+            <li><button type="button" data-tab-jump="press">활동 · 언론</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-head">가입 · 공식 채널</p>
+          <ul class="footer-list">
+            <li><a href="https://forms.gle/fjiq39TXG8zCv5Zh7" target="_blank" rel="noopener">📝 회원 가입 신청</a></li>
+            <li><a href="https://cafe.naver.com/phdra" target="_blank" rel="noopener">☕ 네이버 카페</a></li>
+            <li><a href="https://www.instagram.com/phdra26/" target="_blank" rel="noopener">📸 인스타그램 @phdra26</a></li>
+            <li><a href="https://www.youtube.com/@%EB%B0%B0%EB%8B%AC%EB%9D%BC%EC%9D%B4%EB%8D%94%ED%98%91%ED%9A%8C" target="_blank" rel="noopener">▶️ 유튜브 @배달라이더협회</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col-wide">
+          <p class="footer-head">공식 연락처</p>
+          <ul class="footer-list">
+            <li><span class="footer-text">공식 채널 문의 (네이버 카페 · 인스타그램 DM @phdra26)</span></li>
+            <li><a href="mailto:phdra26@gmail.com">✉️ phdra26@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 포항 배달라이더협회 · 창립 2026.05.26</span>
+        <button type="button" data-modal-open="privacy">개인정보 처리방침</button>
+      </div>
+    </footer>
   </div>
 
   <div class="bottom-bar">
@@ -1340,6 +1744,62 @@
       <a class="cta-primary" id="join-cta" href="https://forms.gle/fjiq39TXG8zCv5Zh7">
         정회원 가입 신청하기 <span>→</span>
       </a>
+    </div>
+  </div>
+
+  <!-- Modal: 협회 소개 -->
+  <div class="modal" id="modal-about" role="dialog" aria-modal="true" aria-labelledby="modal-about-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="modal-about-title">협회 소개</h2>
+        <button class="modal-close" type="button" data-modal-close aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>포항 배달라이더협회</strong>는 지역 배달라이더의 권익 보호와 안전한 배달 문화를 함께 만드는 비영리 자율단체입니다. 2026년 5월 26일 포항에서 창립했습니다.</p>
+        <h3>이런 일을 합니다</h3>
+        <ul>
+          <li>배달라이더 권익 보호와 정책 건의 (포항시 · 시의회)</li>
+          <li>안전한 배달 문화 조성과 라이더 안전교육</li>
+          <li>대이동 ‘행복한끼’ 지원사업 — 동네 음식점이 기부한 음식을 라이더가 직접 배달하며 안부까지 확인하는 민관 협력 나눔</li>
+          <li>정회원 혜택과 공제 운영, 회원 모집</li>
+          <li>유튜브 · 인스타그램 · 네이버 카페로 활동 소식 공유</li>
+        </ul>
+        <h3>정회원 안내</h3>
+        <p>가입비 10,000원(최초 1회) · 정기회비 월 16,000원. 정회원에게는 협회 자체 혜택과 기본 공제를 포함한 9가지 혜택을 드립니다.</p>
+        <h3>문의</h3>
+        <p>네이버 카페 cafe.naver.com/phdra · 인스타그램 DM @phdra26 · 이메일 phdra26@gmail.com</p>
+        <div class="modal-actions">
+          <a class="modal-cta" href="https://forms.gle/fjiq39TXG8zCv5Zh7" target="_blank" rel="noopener">정회원 가입 신청하기 →</a>
+          <button class="modal-sub" type="button" data-tab-jump="benefits">혜택 9가지 보기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: 개인정보 처리방침 -->
+  <div class="modal" id="modal-privacy" role="dialog" aria-modal="true" aria-labelledby="modal-privacy-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="modal-privacy-title">개인정보 처리방침</h2>
+        <button class="modal-close" type="button" data-modal-close aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>포항 배달라이더협회(이하 ‘협회’)는 이 홈페이지를 찾아 주신 분들의 개인정보를 소중히 다룹니다. 아래와 같이 알려 드립니다.</p>
+        <h3>1. 홈페이지에서 수집하는 개인정보</h3>
+        <p>본 홈페이지(phdra26.github.io)는 별도 서버를 두지 않으며, 방문자의 개인정보를 자체적으로 수집하거나 저장하지 않습니다. 이름·연락처 등을 입력받는 칸도 홈페이지 안에는 두지 않았습니다.</p>
+        <h3>2. 브라우저에만 남는 정보</h3>
+        <p>혜택 카드의 ‘관심 체크’는 방문하신 브라우저의 로컬 저장소(localStorage)에만 보관되고, 협회나 외부 서버로 전송되지 않습니다. 마지막으로 보던 탭은 같은 브라우저 세션(sessionStorage)에서만 기억합니다. 이 값들은 방문자가 브라우저 데이터를 지우면 함께 사라지며, 협회는 열람할 수 없습니다.</p>
+        <h3>3. 정회원 가입 신청서</h3>
+        <p>정회원 가입 신청은 협회가 운영하는 구글폼(Google Forms)으로 접수합니다. 신청서에 적어 주신 정보는 ① 가입 심사와 회원 관리 ② 가입·혜택·활동 안내 전달 목적으로만 사용하며, 그 밖의 목적으로 이용하거나 외부에 판매·제공하지 않습니다.</p>
+        <p>신청서는 구글(Google LLC)의 클라우드 서비스에 저장되므로, 접수·보관 과정에는 구글의 개인정보 처리방침이 함께 적용됩니다. 탈퇴하거나 정보 삭제를 요청하시면 지체 없이 파기합니다.</p>
+        <h3>4. 외부 링크</h3>
+        <p>네이버 카페, 인스타그램, 유튜브로 이동하는 링크를 누르면 각 서비스의 개인정보 처리방침이 적용됩니다. 해당 서비스에서 남기는 정보는 협회가 관리하지 않습니다.</p>
+        <h3>5. 문의 · 권리 행사</h3>
+        <p>개인정보의 열람·정정·삭제를 원하시면 이메일 <a href="mailto:phdra26@gmail.com">phdra26@gmail.com</a> 또는 인스타그램 DM(@phdra26)으로 알려 주세요.</p>
+        <p class="modal-meta">시행일: 2026년 12월 11일</p>
+      </div>
     </div>
   </div>
 
@@ -1482,6 +1942,81 @@
           }
         });
       }
+      // Footer tab shortcuts
+      document.querySelectorAll("[data-tab-jump]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var open = document.querySelector(".modal:not([hidden])");
+          if (open) closeModal(open);
+          activateTab(btn.getAttribute("data-tab-jump"));
+          var tabsEl = document.querySelector(".tabs");
+          if (tabsEl && tabsEl.scrollIntoView) {
+            tabsEl.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      // Modals (협회 소개 · 개인정보 처리방침)
+      var lastFocusedEl = null;
+
+      function openModal(name) {
+        var modal = document.getElementById("modal-" + name);
+        if (!modal) return;
+        lastFocusedEl = document.activeElement;
+        modal.hidden = false;
+        document.body.classList.add("modal-open");
+        var target = modal.querySelector(".modal-close") || modal.querySelector(".modal-box");
+        if (target && target.focus) target.focus();
+      }
+
+      function closeModal(modal) {
+        if (!modal || modal.hidden) return;
+        modal.hidden = true;
+        if (!document.querySelector(".modal:not([hidden])")) {
+          document.body.classList.remove("modal-open");
+        }
+        if (lastFocusedEl && lastFocusedEl.focus) {
+          lastFocusedEl.focus();
+        }
+        lastFocusedEl = null;
+      }
+
+      document.querySelectorAll("[data-modal-open]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          openModal(el.getAttribute("data-modal-open"));
+        });
+      });
+
+      document.querySelectorAll(".modal").forEach(function (modal) {
+        modal.querySelectorAll("[data-modal-close]").forEach(function (el) {
+          el.addEventListener("click", function () {
+            closeModal(modal);
+          });
+        });
+        modal.addEventListener("keydown", function (e) {
+          if (e.key !== "Tab") return;
+          var items = modal.querySelectorAll("a[href], button:not([disabled]), [tabindex]:not([tabindex='-1'])");
+          if (!items.length) return;
+          var first = items[0];
+          var last = items[items.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        });
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          var open = document.querySelector(".modal:not([hidden])");
+          if (open) {
+            e.preventDefault();
+            closeModal(open);
+          }
+        }
+      });
     })();
   </script>
 </body>
