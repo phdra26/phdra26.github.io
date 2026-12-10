@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>포항 배달라이더협회 안내</title>
+  <meta name="description" content="포항 배달라이더협회 정회원 9가지 혜택, 회비 안내(가입비 1만 원 · 월 1.6만 원), 현장 활동 소식과 언론 보도, 가입 신청을 한눈에 확인하세요." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="포항 배달라이더협회 정회원 안내 · 가입" />
+  <meta property="og:description" content="정회원 9가지 혜택, 회비 안내, 활동 소식 · 언론 보도, 정회원 가입 신청까지 한 번에 확인하세요." />
+  <meta property="og:image" content="https://phdra26.github.io/logo-original.jpg" />
+  <meta property="og:url" content="https://phdra26.github.io/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="포항 배달라이더협회 정회원 안내 · 가입" />
+  <meta name="twitter:description" content="정회원 9가지 혜택, 회비 안내, 활동 소식 · 언론 보도, 정회원 가입 신청까지 한 번에 확인하세요." />
+  <style>
+    :root {
+      --navy: #0F2342;
+      --navy-deep: #09172D;
+      --navy-soft: #1B3560;
+      --gold: #D9A441;
+      --gold-bright: #F2C14E;
+      --gold-soft: rgba(217, 164, 65, 0.14);
+      --bg: #F4F6FA;
+      --surface: #FFFFFF;
+      --surface-muted: #EEF2F8;
+      --text: #101A2C;
+      --text-muted: #56637A;
+      --border: #DCE3EE;
+      --shadow: 0 8px 24px rgba(15, 35, 66, 0.08);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #081222;
+        --surface: #11203A;
+        --surface-muted: #182B4B;
+        --text: #F2F5FA;
+        --text-muted: #A9B7CE;
+        --border: #253B63;
+        --gold-soft: rgba(242, 193, 78, 0.16);
+        --shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 16px 16px calc(98px + env(safe-area-inset-bottom));
+    }
+
+    /* Hero Banner */
+    .hero {
+      position: relative;
+      background: linear-gradient(145deg, var(--navy-deep) 0%, var(--navy) 58%, var(--navy-soft) 100%);
+      color: #FFFFFF;
+      border-radius: 20px;
+      padding: 20px 18px 20px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(242, 193, 78, 0.35);
+      overflow: hidden;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      border-color: var(--gold-bright);
+      border-style: solid;
+      pointer-events: none;
+      opacity: 0.85;
+    }
+
+    .hero::before {
+      top: 10px;
+      left: 10px;
+      border-width: 2px 0 0 2px;
+      border-top-left-radius: 8px;
+    }
+
+    .hero::after {
+      bottom: 10px;
+      right: 10px;
+      border-width: 0 2px 2px 0;
+      border-bottom-right-radius: 8px;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .logo-pill {
+      display: inline-flex;
+      align-items: center;
+      background: #FFFFFF;
+      padding: 6px 14px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.22);
+    }
+
+    .logo-pill img {
+      display: block;
+      height: 30px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .badge-est {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold-bright);
+      background: rgba(242, 193, 78, 0.14);
+      border: 1px solid rgba(242, 193, 78, 0.45);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .hero h1 {
+      margin: 14px 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+
+    .hero h1 span {
+      color: var(--gold-bright);
+    }
+
+    .hero-sub {
+      margin: 0;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.84);
+    }
+
+    .hero-stats {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 11px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .stat-val {
+      display: block;
+      margin-top: 2px;
+      font-family: "JetBrains Mono", "Pretendard", sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold-bright);
+    }
+
+    /* Tabs */
+    .tabs {
+      margin: 16px 0 14px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 4px;
+      background: var(--surface);
+      padding: 5px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(15, 35, 66, 0.04);
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 10px 4px;
+      border-radius: 10px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .tab-btn.active {
+        background: var(--gold-bright);
+        color: #09172D;
+      }
+    }
+
+    .panel {
+      display: none;
+    }
+
+    .panel.active {
+      display: block;
+    }
+
+    /* Section header */
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 6px 2px 10px;
+    }
+
+    .sec-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sec-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 16px;
+      border-radius: 2px;
+      background: var(--gold);
+    }
+
+    .interest-pill {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--gold-soft);
+      border: 1px solid rgba(217, 164, 65, 0.45);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .interest-pill {
+        color: var(--gold-bright);
+      }
+    }
+
+    /* Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 680px) {
+      .grid-2 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 15px;
+      box-shadow: 0 2px 10px rgba(15, 35, 66, 0.04);
+    }
+
+    /* Benefit item */
+    .benefit-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      cursor: pointer;
+      transition: border-color 0.16s ease, transform 0.12s ease, background 0.16s ease;
+    }
+
+    .benefit-card:active {
+      transform: scale(0.99);
+    }
+
+    .benefit-card.checked {
+      border-color: var(--gold);
+      background: linear-gradient(180deg, var(--surface) 0%, var(--gold-soft) 100%);
+    }
+
+    .b-num {
+      flex: 0 0 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--surface-muted);
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "JetBrains Mono", sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .b-num {
+        color: var(--gold-bright);
+      }
+    }
+
+    .benefit-card.checked .b-num {
+      background: var(--gold);
+      color: #09172D;
+    }
+
+    .b-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .b-title {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 2px;
+    }
+
+    .b-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .b-check {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      background: var(--surface);
+      margin-top: 2px;
+    }
+
+    .benefit-card.checked .b-check {
+      border-color: var(--gold);
+      background: var(--gold);
+      color: #09172D;
+    }
+
+    /* Fee & FAQ */
+    .fee-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 10px 0;
+      border-bottom: 1px dashed var(--border);
+      gap: 10px;
+    }
+
+    .fee-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .fee-row:first-child {
+      padding-top: 0;
+    }
+
+    .fee-k {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .fee-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .fee-v {
+      font-family: "JetBrains Mono", "Pretendard", sans-serif;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .fee-v {
+        color: var(--gold-bright);
+      }
+    }
+
+    .step-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    .step-badge {
+      flex: 0 0 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: var(--gold-bright);
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 13px 15px;
+      text-align: left;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+    }
+
+    .faq-q::after {
+      content: "＋";
+      font-size: 15px;
+      color: var(--gold);
+      flex: 0 0 auto;
+    }
+
+    .faq-item.open .faq-q::after {
+      content: "－";
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 15px 13px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px dashed var(--border);
+      padding-top: 10px;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    .note-box {
+      background: var(--gold-soft);
+      border: 1px solid rgba(217, 164, 65, 0.4);
+      border-radius: 14px;
+      padding: 13px 14px;
+      font-size: 13px;
+      color: var(--text);
+    }
+
+    .note-box strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 14px;
+      color: var(--navy);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .note-box strong {
+        color: var(--gold-bright);
+      }
+    }
+
+    /* Activity & Press */
+    .activity-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 13px 14px;
+    }
+
+    .act-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .act-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--navy);
+      background: var(--gold-soft);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .act-tag {
+        color: var(--gold-bright);
+      }
+    }
+
+    .act-date {
+      font-family: "JetBrains Mono", sans-serif;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .act-title {
+      margin: 0 0 3px;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .act-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+
+    .filter-chip {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .filter-chip.active {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .filter-chip.active {
+        background: var(--gold-bright);
+        color: #09172D;
+        border-color: var(--gold-bright);
+      }
+    }
+
+    .news-card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 15px;
+      transition: border-color 0.15s ease;
+    }
+
+    .news-card:active {
+      border-color: var(--gold);
+    }
+
+    .news-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+
+    .news-outlet {
+      font-weight: 800;
+      color: var(--navy);
+      background: var(--gold-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .news-outlet {
+        color: var(--gold-bright);
+      }
+    }
+
+    .news-date {
+      font-family: "JetBrains Mono", sans-serif;
+      color: var(--text-muted);
+    }
+
+    .news-title {
+      margin: 0 0 4px;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .news-summary {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .search-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .search-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 10px;
+      border-radius: 12px;
+    }
+
+    /* Channel links */
+    .channel-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 15px;
+      transition: border-color 0.15s ease;
+    }
+
+    .channel-link:active {
+      border-color: var(--gold);
+    }
+
+    .ch-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .ch-ico {
+      flex: 0 0 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--surface-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .ch-name {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .ch-handle {
+      font-size: 12px;
+      color: var(--text-muted);
+      word-break: break-all;
+    }
+
+    .ch-arrow {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold);
+      white-space: nowrap;
+    }
+
+    .prompt-btn {
+      display: block;
+      width: 100%;
+      margin-top: 12px;
+      text-align: center;
+      text-decoration: none;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      background: var(--surface-muted);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    /* Fixed Bottom CTA */
+    .bottom-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      z-index: 20;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .bottom-bar {
+        background: rgba(9, 23, 45, 0.92);
+      }
+    }
+
+    .bottom-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      display: flex;
+      gap: 8px;
+    }
+
+    .cta-share {
+      flex: 0 0 auto;
+      appearance: none;
+      background: var(--surface);
+      color: var(--text);
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      padding: 13px 14px;
+      border-radius: 14px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .cta-primary {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+      color: #FFFFFF;
+      border: 1.5px solid var(--gold);
+      font-size: 15px;
+      font-weight: 800;
+      padding: 13px 14px;
+      border-radius: 14px;
+      box-shadow: 0 6px 16px rgba(15, 35, 66, 0.22);
+      white-space: nowrap;
+    }
+
+    .cta-primary span {
+      color: var(--gold-bright);
+      margin-left: 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-top">
+        <div class="logo-pill">
+          <img src="logo-original.jpg" alt="포항 배달라이더협회 로고" />
+        </div>
+        <span class="badge-est">창립 2026.05.26</span>
+      </div>
+      <h1>포항 <span>배달라이더협회</span> 정회원 안내</h1>
+      <p class="hero-sub">포항에서 활동하는 배달라이더의 권익 보호와 안전한 배달 문화를 함께 만드는 비영리 자율단체입니다.</p>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <span class="stat-label">가입비 (최초 1회)</span>
+          <span class="stat-val">10,000원</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">월 회비</span>
+          <span class="stat-val">16,000원</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">정회원 혜택</span>
+          <span class="stat-val">9가지</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="협회 안내 메뉴">
+      <button class="tab-btn active" type="button" data-tab="benefits">혜택 9가지</button>
+      <button class="tab-btn" type="button" data-tab="fees">회비 · FAQ</button>
+      <button class="tab-btn" type="button" data-tab="press">활동 · 언론</button>
+      <button class="tab-btn" type="button" data-tab="channels">공식 채널</button>
+    </nav>
+
+    <!-- Tab 1: Benefits -->
+    <section id="panel-benefits" class="panel active">
+      <div class="sec-head">
+        <h2 class="sec-title">정회원 9가지 혜택</h2>
+        <span class="interest-pill" id="interest-count">관심 체크 0 / 9</span>
+      </div>
+      <div class="grid grid-2" id="benefits-grid">
+        <div class="card benefit-card" data-key="phdra_interest_1" data-label="명절선물(설)" role="button" tabindex="0">
+          <div class="b-num">1</div>
+          <div class="b-body">
+            <p class="b-title">🎁 명절선물</p>
+            <p class="b-desc">연 1회 · 설 명절 정회원 선물 지급</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_2" data-label="생일축하금(5만 원)" role="button" tabindex="0">
+          <div class="b-num">2</div>
+          <div class="b-body">
+            <p class="b-title">🎂 생일축하금</p>
+            <p class="b-desc">베이커리 5만 원 상품권 지원</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_3" data-label="협회 단체복" role="button" tabindex="0">
+          <div class="b-num">3</div>
+          <div class="b-body">
+            <p class="b-title">🧥 협회 단체복 지급</p>
+            <p class="b-desc">정회원 소속 협회 공식 단체복 제공</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_4" data-label="장기입원수당" role="button" tabindex="0">
+          <div class="b-num">4</div>
+          <div class="b-body">
+            <p class="b-title">🏥 장기입원수당</p>
+            <p class="b-desc">입원 4일차부터 1일 4만 원 (최대 5일)</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_5" data-label="소액대출 지원" role="button" tabindex="0">
+          <div class="b-num">5</div>
+          <div class="b-body">
+            <p class="b-title">💳 소액대출 지원</p>
+            <p class="b-desc">최대 300만 원 · 연 3% · 24개월 상환</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_6" data-label="재해사망위로금" role="button" tabindex="0">
+          <div class="b-num">6</div>
+          <div class="b-body">
+            <p class="b-title">🛡️ 재해사망위로금</p>
+            <p class="b-desc">재해 사망 시 위로금 300만 원 지급</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_7" data-label="경조사수당" role="button" tabindex="0">
+          <div class="b-num">7</div>
+          <div class="b-body">
+            <p class="b-title">💐 경조사수당</p>
+            <p class="b-desc">정회원 경조사 시 20만 원 지원</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_8" data-label="제휴업체 할인" role="button" tabindex="0">
+          <div class="b-num">8</div>
+          <div class="b-body">
+            <p class="b-title">🏷️ 제휴업체 할인</p>
+            <p class="b-desc">미소웰한의원 등 협약 제휴처 할인 혜택</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_9" data-label="지역사회 봉사활동" role="button" tabindex="0">
+          <div class="b-num">9</div>
+          <div class="b-body">
+            <p class="b-title">🤝 지역사회 봉사활동</p>
+            <p class="b-desc">포항 지역사회와 함께하는 공익 나눔 활동</p>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 2: Fees & FAQ -->
+    <section id="panel-fees" class="panel">
+      <div class="sec-head">
+        <h2 class="sec-title">회비 안내</h2>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <div class="fee-row">
+            <div>
+              <div class="fee-k">가입비</div>
+              <div class="fee-sub">정회원 최초 가입 시 1회 납부</div>
+            </div>
+            <div class="fee-v">10,000원</div>
+          </div>
+          <div class="fee-row">
+            <div>
+              <div class="fee-k">월 회비</div>
+              <div class="fee-sub">공제조합 납부금 6,000원 포함 총액 (매월 25일 납부)</div>
+            </div>
+            <div class="fee-v">16,000원</div>
+          </div>
+        </div>
+
+        <div class="sec-head" style="margin-top: 8px;">
+          <h2 class="sec-title">자주 묻는 질문 (FAQ)</h2>
+        </div>
+        <div class="grid" id="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button">Q. 가입 신청 후 혜택은 언제부터 적용되나요?</button>
+            <div class="faq-a">신청서 제출만으로 바로 부여되지 않고, 협회의 가입 확인·승인 절차와 가입비·회비 납부 확인이 완료되어 정회원으로 등록된 시점부터 적용됩니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Q. 월 회비 납부일과 납부 방식은 어떻게 되나요?</button>
+            <div class="faq-a">매월 25일 납부 기준이며, 가입 승인 안내 시 전달드리는 계좌 납부(또는 자동이체 설정) 방식으로 진행됩니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Q. 가입비 환불이나 탈퇴 절차가 궁금해요.</button>
+            <div class="faq-a">탈퇴 및 회비 관련 문의는 네이버 카페 또는 인스타그램 DM(@phdra26)으로 연락 주시면 협회 정관 기준에 따라 안내해 드립니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Q. 포항에서 안전교육도 받을 수 있나요?</button>
+            <div class="faq-a">네! 포항시·배민라이더스쿨과 함께 2027년 상·하반기 포항 현지 이륜차 안전교육을 협의 중이며, 상반기는 2027년 4월 중 예정입니다.</div>
+          </div>
+        </div>
+
+        <div class="sec-head" style="margin-top: 8px;">
+          <h2 class="sec-title">가입 절차</h2>
+        </div>
+        <div class="card">
+          <ul class="step-list">
+            <li class="step-item">
+              <span class="step-badge">1</span>
+              <span>아래 <strong>정회원 가입 신청하기</strong>를 눌러 기본 정보와 활동 내용을 작성합니다.</span>
+            </li>
+            <li class="step-item">
+              <span class="step-badge">2</span>
+              <span>협회의 가입 확인·승인 안내와 회비 납부 확인 후 정회원으로 등록됩니다.</span>
+            </li>
+            <li class="step-item">
+              <span class="step-badge">3</span>
+              <span>정회원 9가지 혜택과 협회 공식 공지·교육 일정을 함께 받아보실 수 있습니다.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab 3: Activity & Press -->
+    <section id="panel-press" class="panel">
+      <div class="sec-head">
+        <h2 class="sec-title">협회 현장 활동 소식</h2>
+        <span class="interest-pill">주요 활동 4건</span>
+      </div>
+      <div class="grid grid-2" style="margin-bottom: 16px;">
+        <div class="activity-card">
+          <div class="act-top">
+            <span class="act-tag">봉사 · 나눔</span>
+            <span class="act-date">2026.11.19</span>
+          </div>
+          <p class="act-title">대이동 ‘행복한끼’ 반찬배달 · 치킨 나눔</p>
+          <p class="act-desc">추운 날씨에도 노란 조끼를 입고 취약계층 25세대에 도시락과 치킨 10마리를 직접 전달했어요.</p>
+        </div>
+
+        <div class="activity-card">
+          <div class="act-top">
+            <span class="act-tag">안전 · 교육</span>
+            <span class="act-date">2026.11.11</span>
+          </div>
+          <p class="act-title">배민라이더스쿨 포항 현지 교육 협의</p>
+          <p class="act-desc">강사 양성과정 참여와 함께 2027년 상·하반기 포항 찾아가는 안전교육 추진을 협의했어요.</p>
+        </div>
+
+        <div class="activity-card">
+          <div class="act-top">
+            <span class="act-tag">봉사 · 나눔</span>
+            <span class="act-date">2026.08.13</span>
+          </div>
+          <p class="act-title">말복 맞이 ‘마리아의 집’ 치킨 나눔</p>
+          <p class="act-desc">지역 후원음식점과 함께 사회복지시설에 시원한 마음과 치킨 간식을 재능기부로 배달했어요.</p>
+        </div>
+
+        <div class="activity-card">
+          <div class="act-top">
+            <span class="act-tag">민관 협력</span>
+            <span class="act-date">2026.07.24</span>
+          </div>
+          <p class="act-title">포항시 대이동 ‘행복한끼’ 업무협약</p>
+          <p class="act-desc">지역 식당 6곳·대이동과 협약을 맺고 정기 식사 배달·안부 확인 돌봄 안전망을 시작했어요.</p>
+        </div>
+      </div>
+
+      <div class="sec-head">
+        <h2 class="sec-title">협회 언론 보도</h2>
+        <span class="interest-pill">주요 기사 6건</span>
+      </div>
+
+      <div class="filter-row" id="news-filters">
+        <button class="filter-chip active" type="button" data-cat="all">전체</button>
+        <button class="filter-chip" type="button" data-cat="volunteer">봉사 · 나눔</button>
+        <button class="filter-chip" type="button" data-cat="rights">권익 · 현장</button>
+      </div>
+
+      <div class="grid" id="news-list">
+        <a class="news-card" data-cat="volunteer" href="https://www.hidomin.com/news/articleView.html?idxno=730481">
+          <div class="news-meta">
+            <span class="news-outlet">경북도민일보</span>
+            <span class="news-date">2026.11.22</span>
+          </div>
+          <p class="news-title">포항 대이동·배달라이더협회, 취약계층에 ‘행복한끼’ 전달</p>
+          <p class="news-summary">취약계층 25세대에 월 2회 도시락 전달 및 사회복지시설 치킨 간식 나눔 활동</p>
+        </a>
+
+        <a class="news-card" data-cat="rights" href="https://www.greened.kr/news/articleView.html?idxno=352673">
+          <div class="news-meta">
+            <span class="news-outlet">녹색경제신문</span>
+            <span class="news-date">2026.10.21</span>
+          </div>
+          <p class="news-title">“이주민 배달부 막으려 몸싸움까지”···규제 미흡한 ‘외국인 불법 배달’</p>
+          <p class="news-summary">포항배달라이더협회 신윤철 회장 인터뷰 — 불법 고용 단속 관할 명확화 및 플랫폼 책임 촉구</p>
+        </a>
+
+        <a class="news-card" data-cat="volunteer" href="https://www.ynamnews.co.kr/news/articleView.html?idxno=139731">
+          <div class="news-meta">
+            <span class="news-outlet">영남신문</span>
+            <span class="news-date">2026.08.13</span>
+          </div>
+          <p class="news-title">포항 대이동, 말복 맞아 사회복지시설에 치킨나눔</p>
+          <p class="news-summary">‘대이동 행복한끼’ 후원음식점과 함께 마리아의 집 치킨 전달 재능기부</p>
+        </a>
+
+        <a class="news-card" data-cat="volunteer" href="https://www.yntnews.kr/bbs/board.php?bo_table=news&wr_id=14025">
+          <div class="news-meta">
+            <span class="news-outlet">YNT 영남뉴스통신</span>
+            <span class="news-date">2026.07.24</span>
+          </div>
+          <p class="news-title">포항시 대이동, 배달라이더협회와 행복한끼 지원사업 업무협약 체결</p>
+          <p class="news-summary">지역 식당 6곳·대이동·배달라이더협회 민관협력 복지사업 MOU 체결</p>
+        </a>
+
+        <a class="news-card" data-cat="rights" href="https://www.kbmaeil.com/article/20260721500367">
+          <div class="news-meta">
+            <span class="news-outlet">경북매일</span>
+            <span class="news-date">2026.07.21</span>
+          </div>
+          <p class="news-title">37도 폭염 속 주저앉는 배달원들…포항 신도시엔 ‘쉼터’가 없다</p>
+          <p class="news-summary">흥해·초곡 등 신도시 이동노동자 쉼터 부재 및 민간 편의점 연계 대안 보도</p>
+        </a>
+
+        <a class="news-card" data-cat="rights" href="https://www.kbmaeil.com/article/20260412500541">
+          <div class="news-meta">
+            <span class="news-outlet">경북매일</span>
+            <span class="news-date">2026.04.12</span>
+          </div>
+          <p class="news-title">포항 이동노동자 쉼터, 접근성·출입 인증 문제 해결 과제</p>
+          <p class="news-summary">영일대·오천·상도·양덕 쉼터 접근성 및 전화·카드 출입 인증 개선 필요성 보도</p>
+        </a>
+      </div>
+
+      <div class="search-row">
+        <a class="search-pill" href="https://search.naver.com/search.naver?where=news&query=%ED%8F%AC%ED%95%AD+%EB%B0%B0%EB%8B%AC%EB%9D%BC%EC%9D%B4%EB%8D%94%ED%98%91%ED%9A%8C">
+          🟢 네이버 뉴스 더보기 →
+        </a>
+        <a class="search-pill" href="https://news.google.com/search?q=%ED%8F%AC%ED%95%AD+%EB%B0%B0%EB%8B%AC%EB%9D%BC%EC%9D%B4%EB%8D%94%ED%98%91%ED%9A%8C">
+          🔎 구글 뉴스 더보기 →
+        </a>
+      </div>
+    </section>
+
+    <!-- Tab 4: Official Channels -->
+    <section id="panel-channels" class="panel">
+      <div class="sec-head">
+        <h2 class="sec-title">공식 채널 · 가입 문의</h2>
+      </div>
+      <div class="grid">
+        <a class="channel-link" href="https://forms.gle/fjiq39TXG8zCv5Zh7">
+          <div class="ch-left">
+            <div class="ch-ico">📝</div>
+            <div>
+              <div class="ch-name">정회원 가입 신청서 (구글폼)</div>
+              <div class="ch-handle">forms.gle/fjiq39TXG8zCv5Zh7</div>
+            </div>
+          </div>
+          <span class="ch-arrow">신청하기 →</span>
+        </a>
+
+        <a class="channel-link" href="https://cafe.naver.com/phdra">
+          <div class="ch-left">
+            <div class="ch-ico">☕</div>
+            <div>
+              <div class="ch-name">네이버 공식 카페</div>
+              <div class="ch-handle">cafe.naver.com/phdra</div>
+            </div>
+          </div>
+          <span class="ch-arrow">열기 →</span>
+        </a>
+
+        <a class="channel-link" href="https://www.instagram.com/phdra26/">
+          <div class="ch-left">
+            <div class="ch-ico">📸</div>
+            <div>
+              <div class="ch-name">인스타그램 (@phdra26 · DM 문의)</div>
+              <div class="ch-handle">instagram.com/phdra26</div>
+            </div>
+          </div>
+          <span class="ch-arrow">열기 →</span>
+        </a>
+
+        <a class="channel-link" href="https://www.youtube.com/@%EB%B0%B0%EB%8B%AC%EB%9D%BC%EC%9D%B4%EB%8D%94%ED%98%91%ED%9A%8C">
+          <div class="ch-left">
+            <div class="ch-ico">▶️</div>
+            <div>
+              <div class="ch-name">유튜브 (@배달라이더협회)</div>
+              <div class="ch-handle">youtube.com/@배달라이더협회</div>
+            </div>
+          </div>
+          <span class="ch-arrow">열기 →</span>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <div class="bottom-bar">
+    <div class="bottom-inner">
+      <button class="cta-share" type="button" id="share-btn">📤 공유</button>
+      <a class="cta-primary" id="join-cta" href="https://forms.gle/fjiq39TXG8zCv5Zh7">
+        정회원 가입 신청하기 <span>→</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var tabButtons = document.querySelectorAll(".tab-btn");
+      var panels = {
+        benefits: document.getElementById("panel-benefits"),
+        fees: document.getElementById("panel-fees"),
+        press: document.getElementById("panel-press"),
+        channels: document.getElementById("panel-channels")
+      };
+
+      function activateTab(name) {
+        if (!panels[name]) return;
+        tabButtons.forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-tab") === name);
+        });
+        Object.keys(panels).forEach(function (k) {
+          panels[k].classList.toggle("active", k === name);
+        });
+        try {
+          sessionStorage.setItem("phdra_active_tab", name);
+        } catch (e) {}
+      }
+
+      tabButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activateTab(btn.getAttribute("data-tab"));
+        });
+      });
+
+      try {
+        var savedTab = sessionStorage.getItem("phdra_active_tab");
+        if (savedTab && panels[savedTab]) activateTab(savedTab);
+      } catch (e) {}
+
+      // Benefit interest toggles
+      var cards = document.querySelectorAll(".benefit-card");
+      var countEl = document.getElementById("interest-count");
+
+      function getSelectedLabels() {
+        var list = [];
+        cards.forEach(function (card) {
+          if (localStorage.getItem(card.getAttribute("data-key")) === "1") {
+            list.push(card.getAttribute("data-label"));
+          }
+        });
+        return list;
+      }
+
+      function refreshCount() {
+        var n = 0;
+        cards.forEach(function (card) {
+          var key = card.getAttribute("data-key");
+          var on = localStorage.getItem(key) === "1";
+          card.classList.toggle("checked", on);
+          var badge = card.querySelector(".b-check");
+          if (badge) badge.textContent = on ? "관심 ✓" : "체크";
+          if (on) n += 1;
+        });
+        if (countEl) countEl.textContent = "관심 체크 " + n + " / " + cards.length;
+      }
+
+      function toggleCard(card) {
+        var key = card.getAttribute("data-key");
+        var next = localStorage.getItem(key) === "1" ? "0" : "1";
+        localStorage.setItem(key, next);
+        refreshCount();
+      }
+
+      cards.forEach(function (card) {
+        card.addEventListener("click", function () {
+          toggleCard(card);
+        });
+        card.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            toggleCard(card);
+          }
+        });
+      });
+
+      refreshCount();
+
+      // FAQ accordion
+      document.querySelectorAll("#faq-list .faq-q").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          btn.parentElement.classList.toggle("open");
+        });
+      });
+
+      // News category filter
+      var filterChips = document.querySelectorAll("#news-filters .filter-chip");
+      var newsCards = document.querySelectorAll("#news-list .news-card");
+      filterChips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          var cat = chip.getAttribute("data-cat");
+          filterChips.forEach(function (c) {
+            c.classList.toggle("active", c === chip);
+          });
+          newsCards.forEach(function (card) {
+            var show = cat === "all" || card.getAttribute("data-cat") === cat;
+            card.style.display = show ? "block" : "none";
+          });
+        });
+      });
+
+      // Native Share Sheet (Web Share API) with clipboard fallback
+      var shareBtn = document.getElementById("share-btn");
+      if (shareBtn) {
+        shareBtn.addEventListener("click", function () {
+          var picked = getSelectedLabels();
+          var shareText = "포항 배달라이더협회 정회원 9가지 혜택 · 회비 · 활동 소식 한눈에 보기\n정회원 가입: https://forms.gle/fjiq39TXG8zCv5Zh7";
+          if (picked.length > 0 && picked.length < 9) {
+            shareText = "관심 혜택(" + picked.join(", ") + ") 포함 · " + shareText;
+          }
+          var shareData = {
+            title: "포항 배달라이더협회 정회원 안내",
+            text: shareText
+          };
+          if (window.location && /^https?:/i.test(window.location.href)) {
+            shareData.url = window.location.href;
+          }
+          if (navigator.share) {
+            navigator.share(shareData).catch(function () {});
+          } else {
+            var box = document.getElementById("share-fallback");
+            if (!box) {
+              box = document.createElement("textarea");
+              box.id = "share-fallback";
+              box.readOnly = true;
+              box.rows = 3;
+              box.style.cssText = "width:100%;margin-top:8px;padding:8px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:12px;";
+              document.querySelector(".bottom-bar").appendChild(box);
+            }
+            box.value = shareText + (shareData.url ? "\n" + shareData.url : "");
+            box.focus();
+            box.select();
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
