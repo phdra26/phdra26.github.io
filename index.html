@@ -408,6 +408,14 @@
       color: var(--text-muted);
     }
 
+    .b-cond {
+      display: block;
+      margin-top: 3px;
+      font-size: 12px;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
     .b-check {
       flex: 0 0 auto;
       font-size: 12px;
@@ -1899,15 +1907,17 @@
           <div class="b-body">
             <p class="b-title">🎁 명절선물</p>
             <p class="b-desc">연 1회 · 설 명절 정회원 선물 지급</p>
+            <span class="b-cond">가입 3개월 후부터</span>
           </div>
           <span class="b-check">체크</span>
         </div>
 
-        <div class="card benefit-card" data-key="phdra_interest_2" data-label="생일축하금(5만 원)" role="button" tabindex="0">
+        <div class="card benefit-card" data-key="phdra_interest_2" data-label="생일축하금(5만 원, 2027년 1월부터)" role="button" tabindex="0">
           <div class="b-num">2</div>
           <div class="b-body">
             <p class="b-title">🎂 생일축하금</p>
             <p class="b-desc">베이커리 5만 원 상품권 지원</p>
+            <span class="b-cond">2027년 1월부터 지급</span>
           </div>
           <span class="b-check">체크</span>
         </div>
@@ -1925,7 +1935,8 @@
           <div class="b-num">4</div>
           <div class="b-body">
             <p class="b-title">🏥 장기입원수당</p>
-            <p class="b-desc">입원 4일차부터 1일 4만 원 (최대 5일)</p>
+            <p class="b-desc">입원 4일차부터 1일 4만 원 (최대 5일) · 연 20만 원 한도</p>
+            <span class="b-cond">가입 3개월 후부터</span>
           </div>
           <span class="b-check">체크</span>
         </div>
@@ -1935,6 +1946,7 @@
           <div class="b-body">
             <p class="b-title">💳 소액대출 지원</p>
             <p class="b-desc">최대 300만 원 · 연 3% · 24개월 상환</p>
+            <span class="b-cond">가입 6개월 후부터 · 협회 추천과 공제교육 이수 필요</span>
           </div>
           <span class="b-check">체크</span>
         </div>
@@ -1944,6 +1956,7 @@
           <div class="b-body">
             <p class="b-title">🛡️ 재해사망위로금</p>
             <p class="b-desc">재해 사망 시 위로금 300만 원 지급</p>
+            <span class="b-cond">가입 3개월 후부터</span>
           </div>
           <span class="b-check">체크</span>
         </div>
@@ -1952,16 +1965,17 @@
           <div class="b-num">7</div>
           <div class="b-body">
             <p class="b-title">💐 경조사수당</p>
-            <p class="b-desc">정회원 경조사 시 20만 원 지원</p>
+            <p class="b-desc">연 1회 · 정회원 경조사 시 20만 원 지원</p>
+            <span class="b-cond">가입 3개월 후부터</span>
           </div>
           <span class="b-check">체크</span>
         </div>
 
-        <div class="card benefit-card" data-key="phdra_interest_8" data-label="제휴업체 할인" role="button" tabindex="0">
+        <div class="card benefit-card" data-key="phdra_interest_8" data-label="치료 지원 협력" role="button" tabindex="0">
           <div class="b-num">8</div>
           <div class="b-body">
-            <p class="b-title">🏷️ 제휴업체 할인</p>
-            <p class="b-desc">미소웰한의원 등 협약 제휴처 할인 혜택</p>
+            <p class="b-title">🩺 치료 지원 협력</p>
+            <p class="b-desc">미소웰한의원 치료 지원 협력 및 후원</p>
           </div>
           <span class="b-check">체크</span>
         </div>
@@ -1974,6 +1988,12 @@
           </div>
           <span class="b-check">체크</span>
         </div>
+      </div>
+
+      <div class="note-box" style="margin-top: 12px;">
+        <strong>공제 혜택 이용 조건</strong>
+        공제 혜택은 가입 3개월 후부터 적용됩니다. 소액대출은 가입 6개월 후부터 협회 추천과 공제교육을 이수한 뒤 신청할 수 있습니다. 장기입원수당은 연 20만 원 한도(1일 4만 원, 최대 5일), 경조사수당은 연 1회 지급됩니다.
+        <span style="display: block; margin-top: 6px; font-size: 12px; color: var(--text-muted);">※ 공제 혜택은 노동공제연합 풀빵 공제 약관에 따라 지급됩니다.</span>
       </div>
 
       <div class="sec-head" style="margin-top: 18px;">
@@ -2012,7 +2032,7 @@
               <p class="e-value">1인당 20만 원</p>
             </div>
           </div>
-          <p class="b-desc">2026년 상·하반기 여가활동을 지원하고, 소모임 사업비와 매니저 활동비도 함께 지원합니다.</p>
+          <p class="b-desc">풀빵 공제 연간 계획에 따라 여가활동을 지원하고, 소모임 사업비와 매니저 활동비도 함께 지원합니다.</p>
         </div>
       </div>
 
@@ -2051,7 +2071,7 @@
         <div class="grid" id="faq-list">
           <div class="faq-item">
             <button class="faq-q" type="button">Q. 가입 신청 후 혜택은 언제부터 적용되나요?</button>
-            <div class="faq-a">신청서 제출만으로 바로 부여되지 않고, 협회의 가입 확인·승인 절차와 가입비·회비 납부 확인이 완료되어 정회원으로 등록된 시점부터 적용됩니다.</div>
+            <div class="faq-a">신청서 제출만으로 바로 부여되지 않고, 협회의 가입 확인·승인 절차와 가입비·회비 납부 확인이 완료되어 정회원으로 등록된 시점부터 적용됩니다. 다만 공제 혜택(명절선물·장기입원수당·소액대출·재해사망위로금·경조사수당)은 가입 3개월 후부터 적용되고, 소액대출은 가입 6개월 후부터 협회 추천과 공제교육을 이수한 뒤 신청할 수 있습니다.</div>
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">Q. 월 회비 납부일과 납부 방식은 어떻게 되나요?</button>
@@ -2063,7 +2083,7 @@
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">Q. 적립공제 · 비상금고 · 여가활동 지원은 어떻게 이용하나요?</button>
-            <div class="faq-a">적립공제는 월 5~20만 원을 3년 또는 5년 적립하고, 3년 적립 시 월납입금 1회분, 5년 적립 시 3회분에 축하금을 더해 받는 방식입니다. 비상금고는 회원 90만 원 납부에 풀빵 10만 원 지원을 더해 100만 원 비상금을 만드는 프로그램으로, 현재는 운영하지 않고 수시로 운영합니다. 여가활동 지원은 1인당 20만 원을 2026년 상·하반기에 지원하며 소모임 사업비·매니저 활동비도 함께 챙깁니다. 신청 시기와 대상은 협회 공지로 안내드립니다.</div>
+            <div class="faq-a">적립공제는 월 5~20만 원을 3년 또는 5년 적립하고, 3년 적립 시 월납입금 1회분, 5년 적립 시 3회분에 축하금을 더해 받는 방식입니다. 비상금고는 회원 90만 원 납부에 풀빵 10만 원 지원을 더해 100만 원 비상금을 만드는 프로그램으로, 현재는 운영하지 않고 수시로 운영합니다. 여가활동 지원은 1인당 20만 원을 풀빵 공제 연간 계획에 따라 지원하며 소모임 사업비·매니저 활동비도 함께 챙깁니다. 신청 시기와 대상은 협회 공지로 안내드립니다.</div>
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">Q. 포항에서 안전교육도 받을 수 있나요?</button>
@@ -2322,10 +2342,9 @@
       <div class="hm-status">
         <p class="hm-status-title">🤝 자원봉사단체 등록</p>
         <div class="hm-status-chips">
-          <span class="hm-chip">단체 등록 완료 · 2026년 11월</span>
-          <span class="hm-chip">등록증 발급 예정 · 2027년</span>
+          <span class="hm-chip">자원봉사단체 등록 완료</span>
         </div>
-        <p><strong>2026년 11월</strong> 자원봉사단체 등록을 마쳤습니다. 등록증은 <strong>2027년</strong>에 발급될 예정입니다.</p>
+        <p><strong>2026년 11월 자원봉사단체 등록 완료 (등록증은 2027년 발급 예정)</strong></p>
         <p>행복한끼를 비롯한 협회 봉사활동은 자원봉사단체 활동으로 기록하고, 회원 봉사시간도 1365자원봉사포털을 통해 관리해 나가겠습니다.</p>
       </div>
 
@@ -2468,7 +2487,7 @@
             <span class="act-date">2026.07.24</span>
           </div>
           <p class="act-title">포항시 대이동 ‘행복한끼’ 업무협약</p>
-          <p class="act-desc">지역 식당 6곳·대이동과 협약을 맺고 정기 식사 배달·안부 확인 돌봄 안전망을 시작했어요.</p>
+          <p class="act-desc">협약 당시 지역 식당 6곳(현재 7곳)·대이동과 협약을 맺고 정기 식사 배달·안부 확인 돌봄 안전망을 시작했어요.</p>
         </div>
       </div>
 
@@ -2517,7 +2536,7 @@
             <span class="news-date">2026.07.24</span>
           </div>
           <p class="news-title">포항시 대이동, 배달라이더협회와 행복한끼 지원사업 업무협약 체결</p>
-          <p class="news-summary">지역 식당 6곳·대이동·배달라이더협회 민관협력 복지사업 MOU 체결</p>
+          <p class="news-summary">협약 당시 지역 식당 6곳(현재 7곳)·대이동·배달라이더협회 민관협력 복지사업 MOU 체결</p>
         </a>
 
         <a class="news-card" data-cat="rights" href="https://www.kbmaeil.com/article/20260721500367">
