@@ -738,6 +738,127 @@
       border-radius: 12px;
     }
 
+    /* 2026 History timeline */
+    .history-section {
+      margin-top: 22px;
+      scroll-margin-top: 16px;
+    }
+
+    .history-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 15px 6px;
+      box-shadow: var(--shadow);
+    }
+
+    .history-intro {
+      margin: 0 0 14px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text-muted);
+    }
+
+    .history-timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .history-month {
+      position: relative;
+      display: grid;
+      grid-template-columns: 46px minmax(0, 1fr);
+      column-gap: 12px;
+      padding-bottom: 16px;
+    }
+
+    .history-month:not(:last-child)::before {
+      content: "";
+      position: absolute;
+      left: 22px;
+      top: 30px;
+      bottom: 2px;
+      width: 2px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, rgba(217, 164, 65, 0.55) 0%, rgba(29, 111, 232, 0.16) 100%);
+    }
+
+    .history-badge {
+      position: relative;
+      z-index: 1;
+      align-self: start;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(217, 164, 65, 0.5);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .history-events {
+      list-style: none;
+      margin: 0;
+      padding: 3px 0 0;
+      display: grid;
+      gap: 7px;
+    }
+
+    .history-events li {
+      position: relative;
+      padding-left: 13px;
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--text);
+    }
+
+    .history-events li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .history-date {
+      display: inline-block;
+      margin-right: 6px;
+      font-family: "JetBrains Mono", sans-serif;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--brand);
+      white-space: nowrap;
+    }
+
+    .history-date.month-only {
+      color: var(--gold-ink);
+    }
+
+    @media (max-width: 400px) {
+      .history-month {
+        grid-template-columns: 40px minmax(0, 1fr);
+        column-gap: 10px;
+      }
+
+      .history-badge {
+        width: 40px;
+        font-size: 11.5px;
+      }
+
+      .history-month:not(:last-child)::before {
+        left: 19px;
+      }
+    }
+
     /* Channel links */
     .channel-link {
       display: flex;
@@ -2492,6 +2613,95 @@
           🔎 구글 뉴스 더보기 →
         </a>
       </div>
+
+      <div id="history-section" class="history-section">
+        <div class="sec-head">
+          <h2 class="sec-title">2026년 협회 연혁</h2>
+          <span class="interest-pill">5월 창립 ~ 12월</span>
+        </div>
+        <div class="history-card">
+          <p class="history-intro">
+            2026년 5월 창립총회를 시작으로 정책 제안, 노동공제 가입, 지역 나눔 활동까지 — 협회가 걸어온 한 해를 월별로 정리했습니다.
+          </p>
+          <ol class="history-timeline">
+            <li class="history-month">
+              <span class="history-badge">5월</span>
+              <ul class="history-events">
+                <li><span class="history-date">5. 26.</span>창립총회 개최, 포항 배달라이더협회 창립</li>
+              </ul>
+            </li>
+
+            <li class="history-month">
+              <span class="history-badge">7월</span>
+              <ul class="history-events">
+                <li><span class="history-date">7. 1.</span>미소웰한의원과 회원 치료 지원 협력 및 후원 협약 체결</li>
+                <li><span class="history-date month-only">7월</span>임시총회 개최</li>
+                <li><span class="history-date">7. 24.</span>대이동 지역사회보장협의체·참여 음식점과 「대이동 행복한끼 지원사업」 업무협약 체결</li>
+              </ul>
+            </li>
+
+            <li class="history-month">
+              <span class="history-badge">8월</span>
+              <ul class="history-events">
+                <li><span class="history-date">8. 3.</span>포항시에 배달라이더 정책 제안 4건 제출 (이동노동자 쉼터 확대, 전기이륜차 충전 인프라 점검, 산재예방 정책 연계, 전기이륜차 보급사업 연계)</li>
+                <li><span class="history-date">8. 5.</span>전자총회에서 노동공제연합 풀빵 공제 단체가입 의결</li>
+                <li><span class="history-date">8. 7.</span>행복한끼 첫 배달 — 회원 12명이 대이동 취약계층 25가구에 음식 전달</li>
+                <li><span class="history-date">8. 13.</span>말복 맞이 ‘마리아의 집’ 치킨 나눔 봉사 (회원 7명 참여)</li>
+                <li><span class="history-date month-only">8월</span>「2026 포항 배달라이더 현장정책 수요조사」 실시 (라이더 25명 참여)</li>
+                <li><span class="history-date month-only">8월</span>경찰청에 이륜차 주·정차 과태료 기준 개정안 의견서 제출</li>
+                <li><span class="history-date">8. 25.</span>노동공제연합 풀빵 초청 회원 공제교육 실시</li>
+              </ul>
+            </li>
+
+            <li class="history-month">
+              <span class="history-badge">9월</span>
+              <ul class="history-events">
+                <li><span class="history-date">9. 1.</span>개정 정관 시행 (회원 복지·공제 서비스 근거 마련)</li>
+                <li><span class="history-date">9. 11.</span>행복한끼 배송 대상 35가구로 확대</li>
+                <li><span class="history-date">9. 16.</span>노동공제연합 풀빵 회원조직 가입 승인</li>
+                <li><span class="history-date">9. 17.</span>추석 맞이 이웃돕기, 지역 복지시설에 치킨 기부</li>
+              </ul>
+            </li>
+
+            <li class="history-month">
+              <span class="history-badge">10월</span>
+              <ul class="history-events">
+                <li><span class="history-date month-only">10월</span>포항시의회 행정사무감사 시민제보 제출 (이동노동자 권익 증진 조례 이행 점검 요청)</li>
+                <li><span class="history-date">10. 11.</span>배달 거리 산정 문제를 국민신문고에 제기하고 공론화 시작</li>
+                <li><span class="history-date">10. 21.</span>녹색경제신문 회장 인터뷰 보도</li>
+                <li><span class="history-date">10. 26.</span>제2차 운영위원회 개최 — 협회 단체복 제작, 조직 정비</li>
+                <li><span class="history-date month-only">10월</span>협회 회원 첫 공제 혜택 수령</li>
+              </ul>
+            </li>
+
+            <li class="history-month">
+              <span class="history-badge">11월</span>
+              <ul class="history-events">
+                <li><span class="history-date">11. 9.</span>포항시 경제노동정책과 간담회 (라이더 쉼터, 안전교육, 산재예방 협의)</li>
+                <li><span class="history-date">11. 11.</span>배민라이더스쿨과 2027년 포항 라이더 안전교육 협의 시작</li>
+                <li><span class="history-date">11. 13.</span>2026년 정기총회 개최 — 결산, 2027년 사업계획·예산, 사단법인 전환 추진, 정관 개정, 임원 추인 등 6개 안건 의결</li>
+                <li><span class="history-date">11. 19.</span>행복한끼 정기 배송, 양학 BHC 치킨 10마리 후원</li>
+                <li><span class="history-date">11. 22.</span>경북도민일보 행복한끼 봉사 보도</li>
+                <li><span class="history-date month-only">11월</span>포항시의회 행정사무감사 결과보고서에 협회 시민제보 반영</li>
+                <li><span class="history-date month-only">11월</span>자원봉사단체 등록 완료 (등록증 2027년 발급 예정)</li>
+                <li><span class="history-date month-only">11월</span>노동공제연합 풀빵 공동모금 캠페인에 회원조직으로 참여</li>
+                <li><span class="history-date month-only">11월</span>포항시에 노동공제 회비 지원 건의서, 고용노동부 포항지청에 고용위기지역 지원 관련 질의서 제출</li>
+                <li><span class="history-date month-only">11월</span>네이버 플레이스 협회 등록</li>
+              </ul>
+            </li>
+
+            <li class="history-month">
+              <span class="history-badge">12월</span>
+              <ul class="history-events">
+                <li><span class="history-date month-only">12월</span>노동공제연합 풀빵에 ‘배달라이더 플러스 공제’ 도입 제안</li>
+                <li><span class="history-date">12. 9.</span>협회 공식 SNS 개설 (유튜브, 인스타그램, 네이버 클립, 당근 카페)</li>
+                <li><span class="history-date">12. 11.</span>협회 공식 홈페이지 개설</li>
+                <li><span class="history-date">12. 11.</span>행복한끼 12월 1차 배송 — 회원 8명 참여, 대이동 지역사회보장협의체 위원장·동장 현장 격려, 25가구에 음식과 연말 선물 전달</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
     </section>
 
     <!-- Tab 4: Official Channels -->
@@ -2578,6 +2788,7 @@
             <li><button type="button" data-tab-jump="benefits">정회원 9가지 혜택</button></li>
             <li><button type="button" data-tab-jump="fees">회비 · FAQ</button></li>
             <li><button type="button" data-tab-jump="press">활동 · 언론</button></li>
+            <li><button type="button" data-tab-jump="press" data-jump-to="history-section">2026년 협회 연혁</button></li>
           </ul>
         </div>
 
@@ -2822,6 +3033,12 @@
           var open = document.querySelector(".modal:not([hidden])");
           if (open) closeModal(open);
           activateTab(btn.getAttribute("data-tab-jump"));
+          var jumpTo = btn.getAttribute("data-jump-to");
+          var jumpEl = jumpTo ? document.getElementById(jumpTo) : null;
+          if (jumpEl && jumpEl.scrollIntoView) {
+            jumpEl.scrollIntoView({ behavior: "smooth", block: "start" });
+            return;
+          }
           var tabsEl = document.querySelector(".tabs");
           if (tabsEl && tabsEl.scrollIntoView) {
             tabsEl.scrollIntoView({ behavior: "smooth", block: "start" });
