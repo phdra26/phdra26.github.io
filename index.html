@@ -3610,7 +3610,7 @@
         drawer.setAttribute("aria-hidden", "false");
         openBtn.setAttribute("aria-expanded", "true");
         document.documentElement.classList.add("dr-open");
-        if (closeBtn) closeBtn.focus();
+        if (closeBtn) { try { closeBtn.focus({ preventScroll: true }); } catch (e) { closeBtn.focus(); } }
       }
 
       function closeDrawer() {
@@ -3621,7 +3621,8 @@
         openBtn.setAttribute("aria-expanded", "false");
         document.documentElement.classList.remove("dr-open");
         if (!isModalOpen() && lastFocus && lastFocus.focus) {
-          try { lastFocus.focus(); } catch (e) {}
+          // The menu button sits in a sticky bar; plain focus() scrolls the page to its static position
+          try { lastFocus.focus({ preventScroll: true }); } catch (e) { try { lastFocus.focus(); } catch (e2) {} }
         }
         lastFocus = null;
       }
