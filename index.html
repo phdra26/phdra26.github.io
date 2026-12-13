@@ -1948,7 +1948,7 @@
     }
 
     /* ===== Left slide drawer ===== */
-    body.dr-open {
+    html.dr-open {
       overflow: hidden;
     }
 
@@ -3609,7 +3609,7 @@
         scrim.classList.add("show");
         drawer.setAttribute("aria-hidden", "false");
         openBtn.setAttribute("aria-expanded", "true");
-        document.body.classList.add("dr-open");
+        document.documentElement.classList.add("dr-open");
         if (closeBtn) closeBtn.focus();
       }
 
@@ -3619,7 +3619,7 @@
         scrim.classList.remove("show");
         drawer.setAttribute("aria-hidden", "true");
         openBtn.setAttribute("aria-expanded", "false");
-        document.body.classList.remove("dr-open");
+        document.documentElement.classList.remove("dr-open");
         if (!isModalOpen() && lastFocus && lastFocus.focus) {
           try { lastFocus.focus(); } catch (e) {}
         }
