@@ -96,7 +96,7 @@
     .wrap {
       max-width: 920px;
       margin: 0 auto;
-      padding: 16px 16px calc(124px + env(safe-area-inset-bottom));
+      padding: calc(76px + env(safe-area-inset-top)) 16px calc(124px + env(safe-area-inset-bottom));
     }
 
     /* Hero Banner */
@@ -741,7 +741,7 @@
     /* 2026 History timeline */
     .history-section {
       margin-top: 22px;
-      scroll-margin-top: 16px;
+      scroll-margin-top: 4px;
     }
 
     .history-card {
@@ -1168,7 +1168,7 @@
     .modal {
       position: fixed;
       inset: 0;
-      z-index: 60;
+      z-index: 980;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1875,25 +1875,41 @@
       }
     }
 
-    /* ===== Top slim bar (sticky) ===== */
+    /* ===== Fixed top app bar ===== */
     html {
-      scroll-padding-top: 62px;
+      scroll-padding-top: calc(72px + env(safe-area-inset-top));
     }
 
     .topbar {
-      position: sticky;
+      position: fixed;
       top: 0;
-      z-index: 40;
-      background: rgba(255, 255, 255, 0.86);
-      -webkit-backdrop-filter: saturate(160%) blur(12px);
-      backdrop-filter: saturate(160%) blur(12px);
+      left: 0;
+      right: 0;
+      z-index: 950;
+      padding-top: env(safe-area-inset-top);
+      background: rgba(255, 255, 255, 0.94);
+      -webkit-backdrop-filter: saturate(180%) blur(14px);
+      backdrop-filter: saturate(180%) blur(14px);
       border-bottom: 1px solid var(--border);
+      box-shadow: 0 4px 16px rgba(15, 35, 66, 0.06);
+    }
+
+    /* 은은한 금색 헤어라인 – 협회 남색·금색 아이덴티티 */
+    .topbar::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(217, 164, 65, 0) 0%, rgba(217, 164, 65, 0.5) 50%, rgba(217, 164, 65, 0) 100%);
+      pointer-events: none;
     }
 
     .topbar-inner {
       max-width: 920px;
       margin: 0 auto;
-      padding: 8px 16px;
+      padding: 10px 16px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1904,47 +1920,99 @@
       appearance: none;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      justify-content: center;
+      gap: 8px;
+      height: 40px;
+      padding: 0 16px;
       border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--navy);
+      border-radius: 999px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F3F8FF 100%);
+      color: #0F2342;
       font-family: inherit;
-      font-size: 13px;
-      font-weight: 800;
+      font-size: 13.5px;
+      font-weight: 700;
       letter-spacing: -0.01em;
       line-height: 1;
-      padding: 8px 13px;
-      border-radius: 999px;
       cursor: pointer;
       text-decoration: none;
       white-space: nowrap;
-      box-shadow: 0 2px 8px rgba(15, 35, 66, 0.05);
-      transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease;
+      box-shadow: 0 1px 2px rgba(15, 35, 66, 0.06);
+      -webkit-tap-highlight-color: transparent;
+      transition: border-color 0.16s ease, color 0.16s ease, background 0.16s ease, box-shadow 0.16s ease, transform 0.12s ease;
     }
 
-    .topbar-btn .tb-ico {
-      font-size: 15px;
-      line-height: 1;
-    }
-
-    .topbar-btn:hover,
-    .topbar-btn:focus-visible {
-      border-color: var(--brand);
-      color: var(--brand);
+    .topbar-btn:hover {
+      border-color: rgba(29, 111, 232, 0.45);
+      background: linear-gradient(180deg, #FFFFFF 0%, #E9F2FF 100%);
+      color: #14499E;
+      box-shadow: 0 3px 10px rgba(29, 111, 232, 0.14);
       text-decoration: none;
     }
 
+    .topbar-btn:active {
+      transform: translateY(1px);
+      box-shadow: 0 1px 2px rgba(15, 35, 66, 0.08);
+    }
+
+    .topbar-btn:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+      border-color: var(--brand);
+      color: #14499E;
+      text-decoration: none;
+    }
+
+    /* 또렷한 햄버거 아이콘 */
+    .tb-burger {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 0 0 auto;
+      width: 15px;
+      height: 11px;
+    }
+
+    .tb-burger span {
+      display: block;
+      height: 2px;
+      border-radius: 2px;
+      background: currentColor;
+    }
+
+    .topbar-btn .tb-ico {
+      font-size: 14px;
+      line-height: 1;
+    }
+
+    /* 후원하기 – 따뜻한 골드 캡슐 */
     .topbar-donate {
-      border-color: rgba(217, 164, 65, 0.55);
-      background: var(--gold-soft);
-      color: #7A5A12;
+      border: 1.5px solid #D9A441;
+      background: linear-gradient(135deg, #FFF7E0 0%, #FFEAB3 100%);
+      color: #7A5410;
+      font-weight: 800;
+      box-shadow: 0 2px 10px rgba(217, 164, 65, 0.22);
     }
 
     .topbar-donate:hover,
     .topbar-donate:focus-visible {
-      border-color: var(--gold);
-      background: rgba(217, 164, 65, 0.26);
-      color: #7A5A12;
+      border-color: #C08F2E;
+      background: linear-gradient(135deg, #FFF2CE 0%, #FFE29A 100%);
+      color: #6B4A0E;
+      box-shadow: 0 4px 14px rgba(217, 164, 65, 0.32);
+      text-decoration: none;
+    }
+
+    @media (max-width: 380px) {
+      .topbar-inner {
+        padding: 8px 12px;
+        gap: 8px;
+      }
+
+      .topbar-btn {
+        height: 38px;
+        padding: 0 13px;
+        font-size: 13px;
+      }
     }
 
     /* ===== Left slide drawer ===== */
@@ -1961,7 +2029,7 @@
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.24s ease;
-      z-index: 70;
+      z-index: 960;
     }
 
     .dr-scrim.show {
@@ -1985,7 +2053,7 @@
       transform: translateX(-100%);
       visibility: hidden;
       transition: transform 0.28s cubic-bezier(0.32, 0.72, 0.28, 1), visibility 0s linear 0.28s;
-      z-index: 75;
+      z-index: 970;
     }
 
     .dr-drawer.open {
@@ -2263,10 +2331,12 @@
   <header class="topbar">
     <div class="topbar-inner">
       <button class="topbar-btn" type="button" id="nav-open" aria-controls="nav-drawer" aria-expanded="false">
-        <span class="tb-ico" aria-hidden="true">☰</span> 전체 메뉴
+        <span class="tb-burger" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>전체 메뉴</span>
       </button>
       <a class="topbar-btn topbar-donate" href="https://phdra26.github.io/donate.html">
-        <span class="tb-ico" aria-hidden="true">💛</span> 후원하기
+        <span class="tb-ico" aria-hidden="true">💛</span>
+        <span>후원하기</span>
       </a>
     </div>
   </header>
