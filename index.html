@@ -477,6 +477,20 @@
       color: var(--gold-ink);
     }
 
+    /* 제목 아래 오해 방지 안내 박스 */
+    .is-notice {
+      margin: 0;
+      padding: 9px 11px;
+      border-left: 3px solid var(--gold);
+      border-radius: 8px;
+      background: rgba(242, 193, 78, 0.16);
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1.5;
+      color: var(--navy);
+      word-break: keep-all;
+    }
+
     .is-reset {
       font: inherit;
       font-size: 12px;
@@ -3476,7 +3490,7 @@
     <section id="panel-benefits" class="panel active">
       <div class="sec-head">
         <h2 class="sec-title">정회원 9가지 혜택</h2>
-        <span class="interest-pill" id="interest-count">관심 체크 0 / 9</span>
+        <span class="interest-pill" id="interest-count">내 관심 혜택 0 / 9</span>
       </div>
       <div class="grid grid-2" id="benefits-grid">
         <div class="card benefit-card" data-key="phdra_interest_1" data-label="명절선물(설)" role="button" tabindex="0">
@@ -3568,15 +3582,16 @@
       </div>
 
       <div class="interest-summary" id="interest-summary" data-count="0">
-        <p class="is-empty" id="interest-empty">💡 관심 있는 혜택을 체크하면 예상 지원 내용과 ‘바로 문의하기’가 열립니다.</p>
+        <p class="is-empty" id="interest-empty">💡 관심 있는 혜택을 체크하면 요약과 바로 문의하기가 열립니다. (가입 시 9가지 혜택 모두 적용)</p>
         <div class="is-body" id="interest-body">
           <div class="is-head">
-            <span class="is-head-title">내가 고른 혜택 <strong id="interest-summary-count">0개</strong></span>
+            <span class="is-head-title">관심 표시한 혜택 <strong id="interest-summary-count">0개</strong></span>
             <button class="is-reset" type="button" id="interest-reset">초기화</button>
           </div>
+          <p class="is-notice">정회원이 되시면 9가지 혜택을 모두 받으실 수 있어요. 아래는 그중 특히 궁금한 항목만 모아 본 내용입니다.</p>
           <div class="is-tags" id="interest-tags"></div>
           <div class="is-figures" id="interest-figures"></div>
-          <button class="is-cta" type="button" id="interest-inquiry-btn">💬 선택한 혜택으로 바로 문의하기</button>
+          <button class="is-cta" type="button" id="interest-inquiry-btn">💬 관심 혜택 중심으로 문의하기</button>
         </div>
       </div>
 
@@ -4994,7 +5009,7 @@
 
         var html = "";
         if (cashTotal > 0) {
-          html += '<p class="is-money">수당·상품권 연 최대 <strong>' + manwon(cashTotal) + "</strong></p>";
+          html += '<p class="is-money">표시한 항목 기준 연 최대 <strong>' + manwon(cashTotal) + "</strong> · 가입 시 9가지 모두 적용</p>";
           html += '<p class="is-cond">' + cashParts.join(" + ") + " · 연 한도 기준</p>";
         } else {
           html += '<p class="is-cond">체크한 혜택은 정액 수당이 아니라 조건에 따라 지원·안내되는 항목입니다.</p>';
@@ -5027,7 +5042,7 @@
           if (badge) badge.textContent = on ? "관심 ✓" : "체크";
           if (on) n += 1;
         });
-        if (countEl) countEl.textContent = "관심 체크 " + n + " / " + cards.length;
+        if (countEl) countEl.textContent = "내 관심 혜택 " + n + " / " + cards.length;
         renderSummary();
       }
 
