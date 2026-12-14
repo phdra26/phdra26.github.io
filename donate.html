@@ -148,21 +148,18 @@
       flex-wrap: wrap;
     }
 
-    .logo-pill {
-      display: inline-flex;
-      align-items: center;
-      background: #FFFFFF;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid #E2ECFA;
-      box-shadow: 0 4px 12px rgba(15, 35, 66, 0.08);
+    .hero-logo {
+      display: block;
+      height: 52px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
     }
 
-    .logo-pill img {
-      display: block;
-      height: 30px;
-      width: auto;
-      object-fit: contain;
+    @media (max-width: 480px) {
+      .hero-logo {
+        height: 44px;
+      }
     }
 
     .badge-est {
@@ -1422,9 +1419,7 @@
   <div class="wrap">
     <section class="hero">
       <div class="hero-top">
-        <div class="logo-pill">
-          <img src="logo-original.jpg" alt="배달라이더협회 로고" width="180" height="40" />
-        </div>
+        <img class="hero-logo" src="logo-wide.png" alt="배달라이더협회 로고" width="900" height="354" />
         <span class="badge-est">배달라이더협회 자체 후원</span>
       </div>
       <h1>배달 가방에 <span>이웃의 한 끼</span>를 싣고</h1>
