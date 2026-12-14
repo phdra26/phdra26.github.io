@@ -1569,6 +1569,139 @@
       cursor: pointer;
     }
 
+    /* ===== QR 확대 모달 (현장용) ===== */
+    #modal-qr .modal-box {
+      max-width: 380px;
+    }
+
+    #modal-qr .modal-head {
+      position: relative;
+      justify-content: center;
+      padding: 13px 52px;
+      text-align: center;
+    }
+
+    #modal-qr .modal-head h2 {
+      font-size: 15px;
+      letter-spacing: -0.015em;
+      line-height: 1.35;
+    }
+
+    #modal-qr .modal-head .modal-close {
+      position: absolute;
+      top: 50%;
+      right: 12px;
+      transform: translateY(-50%);
+    }
+
+    #modal-qr .modal-body {
+      padding: 18px 18px calc(20px + env(safe-area-inset-bottom));
+      text-align: center;
+    }
+
+    #modal-qr .qr-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin: 0 0 12px;
+      padding: 4px 12px 4px 5px;
+      border-radius: 999px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    #modal-qr .qr-brand img {
+      display: block;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #FFFFFF;
+    }
+
+    /* 큼직하고 선명한 QR – 흰 바탕 위에 여백(quiet zone)을 넉넉히 */
+    #modal-qr .qr-frame {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: min(258px, 66vw);
+      aspect-ratio: 1 / 1;
+      margin: 0 auto;
+      padding: 10px;
+      border-radius: 20px;
+      border: 1.5px solid var(--border);
+      background: #FFFFFF;
+      box-shadow: 0 12px 28px rgba(15, 35, 66, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.9);
+    }
+
+    #modal-qr .qr-frame::before {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border-radius: 15px;
+      border: 1px solid rgba(217, 164, 65, 0.35);
+      pointer-events: none;
+    }
+
+    #modal-qr .qr-frame img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 8px;
+    }
+
+    #modal-qr .qr-hint {
+      margin: 14px 0 0;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    #modal-qr .qr-url {
+      display: inline-block;
+      margin: 8px 0 0;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(29, 111, 232, 0.08);
+      color: var(--brand-deep);
+      font-size: 12.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      word-break: break-all;
+      text-decoration: none;
+    }
+
+    #modal-qr .qr-save {
+      display: block;
+      margin: 12px auto 0;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    @media (max-width: 520px) {
+      /* 모바일에서도 아래에서 올라오는 시트가 아니라 화면 중앙 카드로 */
+      #modal-qr {
+        align-items: center;
+        padding: 16px;
+      }
+
+      #modal-qr .modal-box {
+        max-width: 380px;
+        max-height: 92vh;
+        border-radius: 20px;
+        border-bottom: 1px solid var(--border);
+      }
+    }
+
     /* ===== 협회 소개 모달 · 공식 소개문 ===== */
     #modal-about .modal-box {
       max-width: 720px;
@@ -2604,16 +2737,38 @@
       text-decoration: none;
     }
 
-    @media (max-width: 380px) {
+    /* 전체 메뉴 · QR · 후원하기 3개 버튼이 좁은 화면에서도 한 줄에 */
+    .topbar-btn {
+      flex: 0 0 auto;
+    }
+
+    @media (max-width: 430px) {
       .topbar-inner {
         padding: 8px 12px;
-        gap: 8px;
+        gap: 7px;
       }
 
       .topbar-btn {
         height: 38px;
-        padding: 0 13px;
+        padding: 0 12px;
+        gap: 6px;
         font-size: 13px;
+      }
+
+      .topbar-btn .tb-ico {
+        font-size: 13px;
+      }
+    }
+
+    @media (max-width: 350px) {
+      .topbar-inner {
+        padding: 8px 9px;
+        gap: 6px;
+      }
+
+      .topbar-btn {
+        padding: 0 10px;
+        font-size: 12.5px;
       }
     }
 
@@ -2935,6 +3090,10 @@
       <button class="topbar-btn" type="button" id="nav-open" aria-controls="nav-drawer" aria-expanded="false">
         <span class="tb-burger" aria-hidden="true"><span></span><span></span><span></span></span>
         <span>전체 메뉴</span>
+      </button>
+      <button class="topbar-btn" type="button" id="qr-open" data-modal-open="qr" aria-controls="modal-qr" aria-expanded="false">
+        <span class="tb-ico" aria-hidden="true">📱</span>
+        <span>QR</span>
       </button>
       <a class="topbar-btn topbar-donate" href="https://phdra26.github.io/donate.html">
         <span class="tb-ico" aria-hidden="true">💛</span>
@@ -4204,6 +4363,29 @@
     </div>
   </div>
 
+  <!-- Modal: 현장용 QR코드 -->
+  <div class="modal" id="modal-qr" role="dialog" aria-modal="true" aria-labelledby="modal-qr-title" hidden>
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h2 id="modal-qr-title">배달라이더협회<br />공식 홈페이지</h2>
+        <button class="modal-close" type="button" data-modal-close aria-label="닫기">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="qr-brand">
+          <img src="logo-square.jpg" alt="" width="20" height="20" />
+          <span>배달라이더협회 · phdra26.github.io</span>
+        </div>
+        <div class="qr-frame">
+          <img src="qr-code.svg" alt="배달라이더협회 공식 홈페이지(https://phdra26.github.io/)로 연결되는 QR코드" width="258" height="258" />
+        </div>
+        <p class="qr-hint">스마트폰 카메라로 비추면 바로 열립니다</p>
+        <a class="qr-url" href="https://phdra26.github.io/">https://phdra26.github.io/</a>
+        <a class="qr-save" href="qr-phdra26.png" download="phdra26-qr.png">인쇄·현장 배포용 QR 이미지(PNG) 저장</a>
+      </div>
+    </div>
+  </div>
+
   <!-- Left slide drawer -->
   <div class="dr-scrim" id="nav-scrim"></div>
   <aside class="dr-drawer" id="nav-drawer" aria-label="전체 메뉴" aria-hidden="true">
@@ -4224,6 +4406,10 @@
       <button class="dr-item" type="button" data-modal-open="about">
         <span class="dr-ico" aria-hidden="true">ℹ️</span>
         <span class="dr-txt">협회 소개<span class="dr-note">협회가 하는 일 · 문의</span></span>
+      </button>
+      <button class="dr-item" type="button" data-modal-open="qr">
+        <span class="dr-ico" aria-hidden="true">📱</span>
+        <span class="dr-txt">현장용 QR코드 확대<span class="dr-note">스마트폰 카메라로 바로 열기</span></span>
       </button>
       <button class="dr-item" type="button" data-tab-jump="press" data-jump-to="history-section">
         <span class="dr-ico" aria-hidden="true">🗓️</span>
@@ -4488,6 +4674,12 @@
         lastFocusedEl = document.activeElement;
         modal.hidden = false;
         document.body.classList.add("modal-open");
+        document.querySelectorAll('[aria-controls="' + modal.id + '"]').forEach(function (el) {
+          el.setAttribute("aria-expanded", "true");
+        });
+        if (name === "qr" && typeof gtag === "function") {
+          gtag("event", "qr_modal_open", { modal: "qr" });
+        }
         var target = modal.querySelector(".modal-close") || modal.querySelector(".modal-box");
         if (target && target.focus) target.focus();
       }
@@ -4495,6 +4687,9 @@
       function closeModal(modal) {
         if (!modal || modal.hidden) return;
         modal.hidden = true;
+        document.querySelectorAll('[aria-controls="' + modal.id + '"]').forEach(function (el) {
+          el.setAttribute("aria-expanded", "false");
+        });
         if (!document.querySelector(".modal:not([hidden])")) {
           document.body.classList.remove("modal-open");
         }
