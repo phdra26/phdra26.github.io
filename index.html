@@ -1876,6 +1876,94 @@
       color: var(--text-muted);
     }
 
+    /* 개인정보 처리방침 */
+    .pv-body {
+      font-size: 13.5px;
+      line-height: 1.78;
+    }
+
+    .pv-lead {
+      margin: 0 0 16px;
+      padding: 11px 13px;
+      background: linear-gradient(135deg, #F8FBFF 0%, #EEF5FF 100%);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 12.8px;
+      line-height: 1.72;
+    }
+
+    .pv-body h3 {
+      margin: 20px 0 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      font-size: 13.5px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      color: var(--navy);
+    }
+
+    .pv-body h3:first-of-type {
+      margin-top: 0;
+    }
+
+    .pv-body ol.pv-list {
+      margin: 0 0 10px;
+      padding-left: 21px;
+    }
+
+    .pv-body ol.pv-list > li {
+      margin-bottom: 6px;
+      padding-left: 1px;
+    }
+
+    .pv-body ol.pv-list > li::marker {
+      font-weight: 700;
+      color: var(--brand-deep);
+    }
+
+    .pv-body ul.pv-list {
+      margin: 0 0 10px;
+      padding-left: 18px;
+    }
+
+    .pv-body ul.pv-list > li {
+      margin-bottom: 5px;
+    }
+
+    .pv-body .pv-sub {
+      margin: 14px 0 6px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .pv-table {
+      width: 100%;
+      margin: 4px 0 12px;
+      border-collapse: collapse;
+      font-size: 12.8px;
+      line-height: 1.6;
+    }
+
+    .pv-table th,
+    .pv-table td {
+      padding: 7px 9px;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .pv-table th {
+      width: 36%;
+      background: #F5F9FF;
+      font-weight: 700;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    .pv-table td {
+      word-break: break-word;
+    }
+
     .modal-actions {
       display: flex;
       flex-wrap: wrap;
@@ -4037,7 +4125,7 @@
 
       <div class="sec-head" style="margin-top: 18px;">
         <h2 class="sec-title">현장 활동 사진</h2>
-        <span class="interest-pill">17장</span>
+        <span class="interest-pill">16장</span>
       </div>
       <div class="hm-gallery">
         <figure class="hm-shot hm-shot--wide">
@@ -4129,12 +4217,6 @@
             <img src="assets/happy-meal/17-door-handover-5.jpg" alt="헬멧과 노란 조끼 차림의 라이더가 대문 앞에서 반찬을 건네는 모습" width="905" height="1200" loading="lazy" />
           </a>
           <figcaption>대문 앞에서 반찬을 전달하는 라이더</figcaption>
-        </figure>
-        <figure class="hm-shot hm-shot--tall">
-          <a href="assets/happy-meal/14-door-handover-4.jpg" target="_blank" rel="noopener">
-            <img src="assets/happy-meal/14-door-handover-4.jpg" alt="협회 점퍼를 입은 라이더가 이웃의 집 문 앞에서 반찬 봉투를 전달하는 모습" width="900" height="1200" loading="lazy" />
-          </a>
-          <figcaption>협회 점퍼 차림으로 이웃의 집 앞까지 찾아간 라이더</figcaption>
         </figure>
         <figure class="hm-shot hm-shot--wide">
           <a href="assets/happy-meal/15-chuseok-chicken-wide.jpg" target="_blank" rel="noopener">
@@ -4814,26 +4896,78 @@
         <h2 id="modal-privacy-title">개인정보 처리방침</h2>
         <button class="modal-close" type="button" data-modal-close aria-label="닫기">✕</button>
       </div>
-      <div class="modal-body">
-        <p>배달라이더협회(이하 ‘협회’)는 이 홈페이지를 찾아 주신 분들의 개인정보를 소중히 다룹니다. 아래와 같이 알려 드립니다.</p>
-        <h3>1. 홈페이지에서 수집하는 개인정보</h3>
-        <p>본 홈페이지(phdra26.github.io)는 별도 서버를 두지 않으며, 방문자의 개인정보를 자체적으로 수집하거나 저장하지 않습니다. 이름·연락처 등을 입력받는 칸도 홈페이지 안에는 두지 않았습니다.</p>
-        <h3>2. 브라우저에 남는 정보와 익명 통계</h3>
-        <p>혜택 카드의 ‘관심 체크’는 방문하신 브라우저의 로컬 저장소(localStorage)에만 보관되고, 협회나 외부 서버로 전송되지 않습니다. 마지막으로 보던 탭은 같은 브라우저 세션(sessionStorage)에서만 기억합니다. 이 값들은 방문자가 브라우저 데이터를 지우면 함께 사라지며, 협회는 열람할 수 없습니다.</p>
-        <p>다만 어떤 혜택을 몇 개 골랐는지, ‘바로 문의하기’를 눌렀는지와 같은 익명 이용 통계가 구글 애널리틱스 4(Google Analytics 4)에 기록됩니다. 통계에는 이름·연락처·문의 내용 같은 개인정보가 담기지 않으며, 협회는 개별 방문자를 확인하는 데 쓰지 않습니다. 관심 혜택과 문의 내용은 방문자가 직접 ‘협회에 바로 보내기’를 눌렀을 때만 협회 구글폼으로 접수됩니다.</p>
-        <h3>3. 정회원 가입 신청서</h3>
-        <p>정회원 가입 신청은 협회가 운영하는 구글폼(Google Forms)으로 접수하며, 신청서를 통해 다음 정보를 수집합니다.</p>
-        <ul>
-          <li>가입·회원 관리에 필요한 정보: 이름, 연락처, 생년월일, 배달 활동 지역 등</li>
-          <li>그 밖에 신청서에 적어 주신 활동 내용·관심 혜택은 가입 심사와 안내에만 참고합니다.</li>
+      <div class="modal-body pv-body">
+        <p class="pv-lead">배달라이더협회(이하 ‘협회’)는 「개인정보 보호법」 제30조에 따라 정보주체의 개인정보를 보호하고 이와 관련한 고충을 신속하고 원활하게 처리할 수 있도록 하기 위하여 다음과 같이 개인정보 처리방침을 수립·공개합니다.</p>
+
+        <h3>제1조 (개인정보의 처리 목적)</h3>
+        <p>협회는 다음의 목적을 위하여 개인정보를 처리합니다. 처리한 개인정보는 다음의 목적 이외의 용도로는 이용되지 않으며, 이용 목적이 변경되는 경우에는 「개인정보 보호법」 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 이행합니다.</p>
+        <ol class="pv-list">
+          <li>정회원 가입 심사 및 회원 관리</li>
+          <li>노동공제연합 ‘풀빵’ 공제 등 회원 혜택의 안내 및 연계</li>
+          <li>한 줄 문의·현장 제보·후원 문의에 대한 응대</li>
+          <li>협회의 공익·권익 활동과 주요 소식 안내</li>
+        </ol>
+
+        <h3>제2조 (수집하는 개인정보의 항목 및 수집 방법)</h3>
+        <p>협회는 별도의 자체 서버를 운영하지 않으며, 홈페이지의 입력 칸은 이용자가 직접 ‘보내기’를 눌렀을 때 협회가 운영하는 구글폼으로 접수됩니다. 협회가 수집하는 개인정보의 항목과 수집 방법은 다음과 같습니다.</p>
+        <ol class="pv-list">
+          <li><strong>정회원 가입 신청(구글폼)</strong> — 이름, 연락처, 생년월일, 배달 활동 지역, 관심 혜택 등 신청서에 기재해 주신 항목</li>
+          <li><strong>한 줄 문의·현장 제보 및 후원 문의</strong> — 홈페이지의 문의·제보 폼과 후원 페이지의 후원 문의 폼으로 접수되는 문의 구분, 문의·제보 내용, 답장 받을 연락처(선택 입력, 익명 제출 가능)</li>
+          <li><strong>서비스 이용 과정에서 생성되는 정보</strong> — 혜택 관심 표시(localStorage)와 마지막으로 본 탭(sessionStorage). 이 값은 이용자의 브라우저에만 저장되고 협회나 외부 서버로 전송되지 않습니다. 아울러 Google Analytics 4를 통해 방문 페이지·유입 경로·기기 및 브라우저 종류 등 비식별 접속·이용 통계가 수집될 수 있으며, 이용자는 브라우저의 쿠키 차단 설정으로 이를 거부할 수 있습니다.</li>
+        </ol>
+
+        <h3>제3조 (개인정보의 처리 및 보유 기간)</h3>
+        <p>협회는 개인정보의 수집·이용 목적이 달성되거나 회원이 탈퇴하거나 삭제를 요청한 경우 해당 개인정보를 지체 없이 파기합니다. 다만 관계 법령에 따라 보존할 필요가 있는 경우에는 해당 법령에서 정한 기간 동안 보관합니다.</p>
+
+        <h3>제4조 (개인정보의 제3자 제공 및 외부 서비스 이용·국외 이전)</h3>
+        <ol class="pv-list">
+          <li>협회는 원칙적으로 정보주체의 동의 없이 개인정보를 외부에 제공하거나 판매하지 않습니다. 다만 정회원이 노동공제연합 ‘풀빵’ 공제 혜택을 이용하기를 희망하여 신청하는 경우에는 본인의 동의를 받아 혜택 연계에 필요한 최소한의 정보만 전달할 수 있습니다.</li>
+          <li>가입 신청서와 문의 폼은 Google LLC의 Google Forms로 접수·저장되고, 접속 통계는 Google Analytics 4를 통해 처리됩니다. 따라서 해당 정보는 구글의 서비스 운영 정책에 따라 국외(미국 등 구글 데이터센터)에 보관·처리될 수 있습니다.</li>
+          <li>홈페이지에서 네이버 카페, 인스타그램, 유튜브 등 외부 서비스로 이동하는 링크를 누르는 경우에는 해당 서비스의 개인정보 처리방침이 적용되며, 협회는 그 서비스에서 수집되는 정보를 관리하지 않습니다.</li>
+        </ol>
+
+        <h3>제5조 (정보주체의 권리·의무 및 행사 방법)</h3>
+        <ol class="pv-list">
+          <li>정보주체는 협회에 대하여 언제든지 개인정보의 열람·정정·삭제·처리정지를 요구할 수 있습니다.</li>
+          <li>권리 행사는 제8조의 개인정보 보호책임자에게 이메일 또는 협회 공식 채널로 요청하실 수 있으며, 협회는 지체 없이 조치합니다.</li>
+          <li>정보주체의 법정대리인이나 위임을 받은 대리인을 통해서도 권리를 행사할 수 있습니다.</li>
+        </ol>
+
+        <h3>제6조 (개인정보의 파기 절차 및 방법)</h3>
+        <ol class="pv-list">
+          <li><strong>파기 절차</strong> — 보유 기간이 지나거나 처리 목적이 달성된 개인정보는 협회 내부 방침에 따라 지체 없이 파기합니다.</li>
+          <li><strong>파기 방법</strong> — 전자적 파일 형태는 복구할 수 없는 기술적 방법으로 영구 삭제하고, 종이 문서로 출력된 경우에는 분쇄하거나 소각합니다.</li>
+        </ol>
+
+        <h3>제7조 (개인정보의 안전성 확보 조치)</h3>
+        <ol class="pv-list">
+          <li><strong>관리적 조치</strong> — 개인정보를 처리하는 인원을 협회 운영진으로 한정하여 접근 권한을 최소화합니다.</li>
+          <li><strong>기술적 조치</strong> — 홈페이지 전 구간을 HTTPS로 암호화하여 전송하고, 접속 통계는 개인을 식별할 수 없는 형태로 처리합니다.</li>
+        </ol>
+
+        <h3>제8조 (개인정보 보호책임자 및 권익침해 구제)</h3>
+        <p>협회는 개인정보 처리에 관한 업무를 총괄하고, 개인정보 처리와 관련한 정보주체의 불만 처리와 피해 구제를 위하여 아래와 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
+        <table class="pv-table">
+          <tbody>
+            <tr><th>단체명</th><td>배달라이더협회</td></tr>
+            <tr><th>개인정보 보호책임자</th><td>신윤철 (회장)</td></tr>
+            <tr><th>이메일</th><td>phdra26@gmail.com</td></tr>
+            <tr><th>인스타그램</th><td>@phdra26 (DM)</td></tr>
+            <tr><th>네이버 카페</th><td>cafe.naver.com/phdra</td></tr>
+          </tbody>
+        </table>
+        <p class="pv-sub">권익침해 구제 방법</p>
+        <p>개인정보 침해에 대한 피해 구제와 상담이 필요하신 경우 아래 기관에 문의하실 수 있습니다.</p>
+        <ul class="pv-list">
+          <li>개인정보분쟁조정위원회 — 국번 없이 1833-6972 · www.kopico.go.kr</li>
+          <li>개인정보침해신고센터 — 국번 없이 118 · privacy.kisa.or.kr</li>
+          <li>대검찰청 — 국번 없이 1301 · www.spo.go.kr</li>
+          <li>경찰청 — 국번 없이 182 · ecrm.police.go.kr</li>
         </ul>
-        <p>수집한 정보는 ① 가입 심사와 회원 관리 ② 가입·혜택·활동 안내 전달 목적으로만 사용하며, 그 밖의 목적으로 이용하거나 외부에 판매·제공하지 않습니다.</p>
-        <p>보유·파기: 신청서는 회원 자격이 유지되는 기간 동안 보관하며, 탈퇴하거나 정보 삭제를 요청하시면 지체 없이 파기합니다. 신청서는 구글(Google LLC)의 클라우드 서비스에 저장되므로, 접수·보관 과정에는 구글의 개인정보 처리방침이 함께 적용됩니다.</p>
-        <h3>4. 외부 링크</h3>
-        <p>네이버 카페, 인스타그램, 유튜브로 이동하는 링크를 누르면 각 서비스의 개인정보 처리방침이 적용됩니다. 해당 서비스에서 남기는 정보는 협회가 관리하지 않습니다.</p>
-        <h3>5. 문의 · 권리 행사</h3>
-        <p>개인정보의 열람·정정·삭제를 원하시면 이메일 <a href="mailto:phdra26@gmail.com">phdra26@gmail.com</a> 또는 인스타그램 DM(@phdra26)으로 알려 주세요.</p>
-        <p class="modal-meta">시행일: 2026년 12월 14일</p>
+
+        <h3>제9조 (개인정보 처리방침의 변경)</h3>
+        <p>이 개인정보 처리방침은 2026년 12월 14일부터 시행합니다. 법령·정책 또는 협회 내부 방침에 따라 내용이 추가·삭제·수정되는 경우에는 변경 사항을 홈페이지 공지를 통해 안내드립니다.</p>
+        <p class="modal-meta">공고일: 2026년 12월 14일 · 시행일: 2026년 12월 14일</p>
       </div>
     </div>
   </div>
