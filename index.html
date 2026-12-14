@@ -589,6 +589,196 @@
       display: block;
     }
 
+    /* Quick inquiry · field report */
+    .qi-card {
+      display: grid;
+      gap: 10px;
+      padding: 16px;
+      scroll-margin-top: 86px;
+    }
+
+    #qi-form {
+      display: grid;
+      gap: 10px;
+    }
+
+    .qi-lead {
+      margin: 0;
+      font-size: 13px;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    .qi-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .qi-chip {
+      appearance: none;
+      -webkit-appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-muted);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 8px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      line-height: 1.2;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .qi-chip.active {
+      background: var(--brand-grad);
+      border-color: transparent;
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(29, 111, 232, 0.22);
+    }
+
+    .qi-label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 2px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+    }
+
+    .qi-req {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--brand);
+      border-radius: 999px;
+      padding: 2px 7px;
+    }
+
+    .qi-opt {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--surface-muted);
+      border-radius: 999px;
+      padding: 2px 7px;
+    }
+
+    .qi-textarea,
+    .qi-input {
+      width: 100%;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 11px 12px;
+      -webkit-appearance: none;
+    }
+
+    .qi-textarea {
+      min-height: 96px;
+      line-height: 1.55;
+      resize: vertical;
+    }
+
+    .qi-textarea:focus,
+    .qi-input:focus {
+      outline: none;
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px rgba(29, 111, 232, 0.14);
+    }
+
+    .qi-textarea::placeholder,
+    .qi-input::placeholder {
+      color: #9AA8BE;
+    }
+
+    .qi-submit {
+      appearance: none;
+      -webkit-appearance: none;
+      border: 0;
+      width: 100%;
+      margin-top: 2px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 800;
+      color: #FFFFFF;
+      background: var(--brand-grad);
+      border-radius: 14px;
+      padding: 14px 16px;
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(29, 111, 232, 0.22);
+    }
+
+    .qi-submit:disabled {
+      opacity: 0.6;
+      cursor: default;
+      box-shadow: none;
+    }
+
+    .qi-msg {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #C0392B;
+      word-break: keep-all;
+    }
+
+    .qi-msg:empty {
+      display: none;
+    }
+
+    .qi-hint {
+      margin: 0;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: center;
+      word-break: keep-all;
+    }
+
+    .qi-done {
+      display: grid;
+      gap: 6px;
+      text-align: center;
+      padding: 22px 14px;
+      background: linear-gradient(180deg, var(--surface) 0%, var(--gold-soft) 100%);
+      border: 1px dashed rgba(217, 164, 65, 0.6);
+      border-radius: 14px;
+    }
+
+    .qi-done-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--gold-ink);
+    }
+
+    .qi-done-text {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    .qi-again {
+      justify-self: center;
+      margin-top: 4px;
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--brand);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
     .note-box {
       background: var(--gold-soft);
       border: 1px solid rgba(217, 164, 65, 0.4);
@@ -2986,6 +3176,33 @@
         </div>
 
         <div class="sec-head" style="margin-top: 8px;">
+          <h2 class="sec-title">💬 가입 전 한 줄 문의 · 현장 제보</h2>
+        </div>
+        <div class="card qi-card" id="quick-inquiry">
+          <div id="qi-form">
+            <p class="qi-lead">가입 전 궁금한 점이나 현장의 부당한 단가·위험 구간을 편하게 남겨 주세요. 익명으로도 보낼 수 있습니다.</p>
+            <div class="qi-chips" role="group" aria-label="문의 구분">
+              <button class="qi-chip active" type="button" data-qi-cat="가입 문의" aria-pressed="true">가입 문의</button>
+              <button class="qi-chip" type="button" data-qi-cat="단가·불공정 제보" aria-pressed="false">단가·불공정 제보</button>
+              <button class="qi-chip" type="button" data-qi-cat="위험 구간·사고 제보" aria-pressed="false">위험 구간·사고 제보</button>
+              <button class="qi-chip" type="button" data-qi-cat="기타" aria-pressed="false">기타</button>
+            </div>
+            <label class="qi-label" for="qi-body">내용 <span class="qi-req">필수</span></label>
+            <textarea class="qi-textarea" id="qi-body" rows="4" placeholder="궁금한 점이나 제보 내용을 편하게 적어 주세요."></textarea>
+            <label class="qi-label" for="qi-contact">답장 받을 연락처 <span class="qi-opt">선택</span></label>
+            <input class="qi-input" id="qi-contact" type="text" autocomplete="off" placeholder="카톡 ID · 이메일 · 전화번호 중 편한 것 (익명 가능)" />
+            <p class="qi-msg" id="qi-msg" role="status" aria-live="polite"></p>
+            <button class="qi-submit" type="button" id="qi-submit">협회에 바로 보내기</button>
+            <p class="qi-hint">보낸 내용은 협회 확인용으로만 쓰입니다.</p>
+          </div>
+          <div class="qi-done" id="qi-done" hidden>
+            <p class="qi-done-title" id="qi-done-title">접수되었습니다 ✓</p>
+            <p class="qi-done-text" id="qi-done-text">확인 후 연락드리겠습니다.</p>
+            <button class="qi-again" type="button" id="qi-again">한 번 더 보내기</button>
+          </div>
+        </div>
+
+        <div class="sec-head" style="margin-top: 8px;">
           <h2 class="sec-title">가입 절차</h2>
         </div>
         <div class="card">
@@ -4018,6 +4235,10 @@
         <span class="dr-ico" aria-hidden="true">💳</span>
         <span class="dr-txt">회비 · FAQ<span class="dr-note">가입비 10,000원 · 월 16,000원</span></span>
       </button>
+      <button class="dr-item" type="button" data-tab-jump="fees" data-jump-to="quick-inquiry">
+        <span class="dr-ico" aria-hidden="true">💬</span>
+        <span class="dr-txt">한 줄 문의 · 제보<span class="dr-note">익명으로도 보낼 수 있어요</span></span>
+      </button>
       <a class="dr-item dr-strong" href="https://phdra26.github.io/donate.html">
         <span class="dr-ico" aria-hidden="true">💛</span>
         <span class="dr-txt">협회 후원하기<span class="dr-note">자체 후원 계좌 안내</span></span>
@@ -4436,6 +4657,118 @@
 
       window.addEventListener("load", function () { applyHash(true); });
       window.addEventListener("hashchange", function () { applyHash(false); });
+    })();
+  </script>
+  <script>
+    /* Quick inquiry · field report → Google Forms (phdra26@gmail.com) */
+    (function () {
+      var card = document.getElementById("quick-inquiry");
+      if (!card) return;
+
+      var ENDPOINT = "https://docs.google.com/forms/d/e/1FAIpQLScBVDbsZICJXUd41Q0NwEkLc4Ub7W00lcECBQfpkIeO_RCkAw/formResponse";
+      var ENTRY = {
+        cat: "entry.729776580",
+        body: "entry.611883786",
+        contact: "entry.1016831112"
+      };
+
+      var chips = card.querySelectorAll(".qi-chip");
+      var formEl = document.getElementById("qi-form");
+      var bodyEl = document.getElementById("qi-body");
+      var contactEl = document.getElementById("qi-contact");
+      var msgEl = document.getElementById("qi-msg");
+      var btn = document.getElementById("qi-submit");
+      var doneEl = document.getElementById("qi-done");
+      var doneText = document.getElementById("qi-done-text");
+      var againBtn = document.getElementById("qi-again");
+      var category = "가입 문의";
+      var sending = false;
+
+      chips.forEach(function (chip) {
+        chip.addEventListener("click", function () {
+          category = chip.getAttribute("data-qi-cat") || "가입 문의";
+          chips.forEach(function (c) {
+            var on = c === chip;
+            c.classList.toggle("active", on);
+            c.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+        });
+      });
+
+      function setMsg(text) {
+        if (msgEl) msgEl.textContent = text;
+      }
+
+      function showDone(hasContact) {
+        sending = false;
+        if (btn) {
+          btn.disabled = false;
+          btn.textContent = "협회에 바로 보내기";
+        }
+        if (doneText) {
+          doneText.textContent = hasContact
+            ? "확인 후 연락드리겠습니다."
+            : "소중한 제보 감사합니다.";
+        }
+        if (formEl) formEl.hidden = true;
+        if (doneEl) doneEl.hidden = false;
+        if (typeof gtag === "function") {
+          try {
+            gtag("event", "inquiry_submit", {
+              inquiry_category: category,
+              has_contact: hasContact ? "yes" : "no"
+            });
+          } catch (e) {}
+        }
+      }
+
+      function send() {
+        if (sending) return;
+        var text = (bodyEl && bodyEl.value ? bodyEl.value : "").trim();
+        if (!text) {
+          setMsg("보내실 내용을 적어 주세요.");
+          if (bodyEl) bodyEl.focus();
+          return;
+        }
+        setMsg("");
+        sending = true;
+        if (btn) {
+          btn.disabled = true;
+          btn.textContent = "보내는 중…";
+        }
+
+        var contact = (contactEl && contactEl.value ? contactEl.value : "").trim();
+        var data = new URLSearchParams();
+        data.append(ENTRY.cat, category);
+        data.append(ENTRY.body, text);
+        data.append(ENTRY.contact, contact);
+
+        fetch(ENDPOINT, { method: "POST", mode: "no-cors", body: data })
+          .then(function () {
+            showDone(!!contact);
+          })
+          .catch(function () {
+            sending = false;
+            if (btn) {
+              btn.disabled = false;
+              btn.textContent = "협회에 바로 보내기";
+            }
+            setMsg("전송이 되지 않았습니다. 잠시 뒤 다시 시도하시거나 phdra26@gmail.com 으로 알려 주세요.");
+          });
+      }
+
+      if (btn) btn.addEventListener("click", send);
+
+      if (againBtn) {
+        againBtn.addEventListener("click", function () {
+          if (bodyEl) bodyEl.value = "";
+          if (contactEl) contactEl.value = "";
+          setMsg("");
+          if (doneEl) doneEl.hidden = true;
+          if (formEl) formEl.hidden = false;
+          if (bodyEl) bodyEl.focus();
+        });
+      }
     })();
   </script>
 </body>
