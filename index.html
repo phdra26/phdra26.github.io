@@ -4767,6 +4767,12 @@
 
       if (btn) btn.addEventListener("click", send);
 
+      if (bodyEl) {
+        bodyEl.addEventListener("input", function () {
+          if (msgEl && msgEl.textContent) setMsg("");
+        });
+      }
+
       if (againBtn) {
         againBtn.addEventListener("click", function () {
           if (bodyEl) bodyEl.value = "";
