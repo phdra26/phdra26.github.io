@@ -965,6 +965,8 @@
     .cta-share {
       flex: 0 0 auto;
       appearance: none;
+      min-width: 112px;
+      text-align: center;
       background: var(--surface);
       color: var(--text);
       border: 1.5px solid var(--border);
@@ -975,6 +977,40 @@
       border-radius: 14px;
       cursor: pointer;
       white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .cta-share.copied {
+      background: var(--brand-grad);
+      border-color: var(--gold);
+      color: #FFFFFF;
+    }
+
+    /* Toast (bottom bar notice) */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(78px + env(safe-area-inset-bottom));
+      transform: translate(-50%, 14px);
+      z-index: 60;
+      max-width: calc(100% - 32px);
+      padding: 11px 18px;
+      border-radius: 999px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: 0 12px 28px rgba(15, 35, 66, 0.28);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+      text-align: center;
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
     }
 
     .cta-primary {
@@ -3752,9 +3788,11 @@
     </footer>
   </div>
 
+  <div class="toast" id="toast" role="status" aria-live="polite">홈페이지 주소가 복사되었습니다 ✓</div>
+
   <div class="bottom-bar">
     <div class="bottom-inner">
-      <button class="cta-share" type="button" id="share-btn">📤 공유</button>
+      <button class="cta-share" type="button" id="share-btn">🔗 주소 복사</button>
       <a class="cta-primary" id="join-cta" href="https://forms.gle/fjiq39TXG8zCv5Zh7">
         정회원 가입 신청하기 <span>→</span>
       </a>
@@ -4123,37 +4161,61 @@
         });
       });
 
-      // Native Share Sheet (Web Share API) with clipboard fallback
+      // Copy homepage address to clipboard (toast + button notice)
       var shareBtn = document.getElementById("share-btn");
       if (shareBtn) {
+        var SITE_URL = "https://phdra26.github.io/";
+        var toast = document.getElementById("toast");
+        var btnTimer = null;
+        var toastTimer = null;
+
+        function fallbackCopy(text) {
+          var ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.top = "-1000px";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          ta.setSelectionRange(0, text.length);
+          var ok = false;
+          try {
+            ok = document.execCommand("copy");
+          } catch (e) {
+            ok = false;
+          }
+          document.body.removeChild(ta);
+          return ok;
+        }
+
+        function showToast() {
+          if (!toast) return;
+          toast.classList.add("show");
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toast.classList.remove("show");
+          }, 2400);
+        }
+
+        function onCopied() {
+          shareBtn.textContent = "복사됨 ✓";
+          shareBtn.classList.add("copied");
+          showToast();
+          clearTimeout(btnTimer);
+          btnTimer = setTimeout(function () {
+            shareBtn.textContent = "🔗 주소 복사";
+            shareBtn.classList.remove("copied");
+          }, 2000);
+        }
+
         shareBtn.addEventListener("click", function () {
-          var picked = getSelectedLabels();
-          var shareText = "배달라이더협회 정회원 9가지 혜택 · 적립공제·비상금고·여가 지원 · 회비 안내 한눈에 보기\n정회원 가입: https://forms.gle/fjiq39TXG8zCv5Zh7";
-          if (picked.length > 0 && picked.length < 9) {
-            shareText = "관심 혜택(" + picked.join(", ") + ") 포함 · " + shareText;
-          }
-          var shareData = {
-            title: "배달라이더협회 정회원 안내",
-            text: shareText
-          };
-          if (window.location && /^https?:/i.test(window.location.href)) {
-            shareData.url = window.location.href;
-          }
-          if (navigator.share) {
-            navigator.share(shareData).catch(function () {});
-          } else {
-            var box = document.getElementById("share-fallback");
-            if (!box) {
-              box = document.createElement("textarea");
-              box.id = "share-fallback";
-              box.readOnly = true;
-              box.rows = 3;
-              box.style.cssText = "width:100%;margin-top:8px;padding:8px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:12px;";
-              document.querySelector(".bottom-bar").appendChild(box);
-            }
-            box.value = shareText + (shareData.url ? "\n" + shareData.url : "");
-            box.focus();
-            box.select();
+          if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(SITE_URL).then(onCopied, function () {
+              if (fallbackCopy(SITE_URL)) onCopied();
+            });
+          } else if (fallbackCopy(SITE_URL)) {
+            onCopied();
           }
         });
       }
