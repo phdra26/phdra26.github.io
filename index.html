@@ -4189,8 +4189,9 @@
           return ok;
         }
 
-        function showToast() {
+        function showToast(msg) {
           if (!toast) return;
+          toast.textContent = msg;
           toast.classList.add("show");
           clearTimeout(toastTimer);
           toastTimer = setTimeout(function () {
@@ -4201,7 +4202,7 @@
         function onCopied() {
           shareBtn.textContent = "복사됨 ✓";
           shareBtn.classList.add("copied");
-          showToast();
+          showToast("홈페이지 주소가 복사되었습니다 ✓");
           clearTimeout(btnTimer);
           btnTimer = setTimeout(function () {
             shareBtn.textContent = "🔗 주소 복사";
@@ -4209,13 +4210,23 @@
           }, 2000);
         }
 
+        function onCopyFailed() {
+          showToast("주소: " + SITE_URL);
+        }
+
         shareBtn.addEventListener("click", function () {
           if (navigator.clipboard && window.isSecureContext) {
             navigator.clipboard.writeText(SITE_URL).then(onCopied, function () {
-              if (fallbackCopy(SITE_URL)) onCopied();
+              if (fallbackCopy(SITE_URL)) {
+                onCopied();
+              } else {
+                onCopyFailed();
+              }
             });
           } else if (fallbackCopy(SITE_URL)) {
             onCopied();
+          } else {
+            onCopyFailed();
           }
         });
       }
