@@ -545,6 +545,14 @@
       word-break: keep-all;
     }
 
+    .is-plus {
+      margin: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--gold-ink);
+      word-break: keep-all;
+    }
+
     .is-list {
       margin: 0;
       padding-left: 15px;
@@ -3497,7 +3505,7 @@
           <div class="b-num">1</div>
           <div class="b-body">
             <p class="b-title">🎁 명절선물</p>
-            <p class="b-desc">연 1회 · 설 명절 정회원 선물 지급</p>
+            <p class="b-desc">연 1회 · 설 명절 약 3만 5천 원 상당 선물 지급</p>
             <span class="b-cond">가입 3개월 후부터</span>
           </div>
           <span class="b-check">체크</span>
@@ -4983,6 +4991,7 @@
         var cashParts = [];
         var detailLines = [];
         var itemNames = [];
+        var giftPicked = false;
 
         selected.forEach(function (key) {
           var info = BENEFIT_INFO[key];
@@ -5002,6 +5011,8 @@
             detailLines.push("<strong>소액대출 최대 300만 원</strong>(연 3%, 24개월 상환) · 가입 6개월 후부터, 협회 추천과 공제교육 이수 필요");
           } else if (info.kind === "grant") {
             detailLines.push("<strong>재해사망위로금 300만 원</strong> · 재해 사망 시 지급");
+          } else if (key === "phdra_interest_1") {
+            giftPicked = true;
           } else {
             itemNames.push(info.name);
           }
@@ -5013,6 +5024,10 @@
           html += '<p class="is-cond">' + cashParts.join(" + ") + " · 연 한도 기준</p>";
         } else {
           html += '<p class="is-cond">체크한 혜택은 정액 수당이 아니라 조건에 따라 지원·안내되는 항목입니다.</p>';
+        }
+
+        if (giftPicked) {
+          html += '<p class="is-plus">＋ 명절선물 약 3.5만 원 상당 현물 선물 · 연 1회 설 명절(가입 3개월 후부터 지급)</p>';
         }
 
         var lines = detailLines.slice();
