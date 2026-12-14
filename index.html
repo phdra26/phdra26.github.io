@@ -424,6 +424,145 @@
       color: #09172D;
     }
 
+    /* 내가 고른 혜택 요약 바 */
+    .interest-summary {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border: 1px dashed rgba(217, 164, 65, 0.7);
+      border-radius: 14px;
+      background: var(--surface-muted);
+      scroll-margin-top: 86px;
+    }
+
+    .interest-summary[data-count="0"] .is-body {
+      display: none;
+    }
+
+    .interest-summary:not([data-count="0"]) {
+      background: linear-gradient(180deg, var(--surface) 0%, var(--gold-soft) 100%);
+      border-style: solid;
+    }
+
+    .interest-summary:not([data-count="0"]) .is-empty {
+      display: none;
+    }
+
+    .is-empty {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    .is-body {
+      display: grid;
+      gap: 10px;
+    }
+
+    .is-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .is-head-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .is-head-title strong {
+      font-family: "JetBrains Mono", "Pretendard", sans-serif;
+      color: var(--gold-ink);
+    }
+
+    .is-reset {
+      font: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      cursor: pointer;
+    }
+
+    .is-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .is-tag {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      background: #FFFFFF;
+      border: 1px solid rgba(217, 164, 65, 0.5);
+      border-radius: 999px;
+      padding: 3px 9px;
+    }
+
+    .is-figures {
+      display: grid;
+      gap: 6px;
+    }
+
+    .is-money {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+      word-break: keep-all;
+    }
+
+    .is-money strong {
+      font-family: "JetBrains Mono", "Pretendard", sans-serif;
+      font-size: 16px;
+      color: var(--brand);
+    }
+
+    .is-cond {
+      margin: 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    .is-list {
+      margin: 0;
+      padding-left: 15px;
+      display: grid;
+      gap: 3px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      word-break: keep-all;
+    }
+
+    .is-list strong {
+      color: var(--text);
+    }
+
+    .is-cta {
+      width: 100%;
+      font: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      color: #0F2342;
+      background: linear-gradient(135deg, #F2C14E 0%, #D9A441 100%);
+      border: 0;
+      border-radius: 12px;
+      padding: 12px 14px;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(217, 164, 65, 0.28);
+    }
+
+    .is-cta:active {
+      transform: scale(0.99);
+    }
+
     /* Extra benefits (적립공제 · 비상금고 · 여가 지원) */
     .extra-card {
       border-color: rgba(217, 164, 65, 0.45);
@@ -3428,6 +3567,19 @@
         </div>
       </div>
 
+      <div class="interest-summary" id="interest-summary" data-count="0">
+        <p class="is-empty" id="interest-empty">💡 관심 있는 혜택을 체크하면 예상 지원 내용과 ‘바로 문의하기’가 열립니다.</p>
+        <div class="is-body" id="interest-body">
+          <div class="is-head">
+            <span class="is-head-title">내가 고른 혜택 <strong id="interest-summary-count">0개</strong></span>
+            <button class="is-reset" type="button" id="interest-reset">초기화</button>
+          </div>
+          <div class="is-tags" id="interest-tags"></div>
+          <div class="is-figures" id="interest-figures"></div>
+          <button class="is-cta" type="button" id="interest-inquiry-btn">💬 선택한 혜택으로 바로 문의하기</button>
+        </div>
+      </div>
+
       <div class="note-box" style="margin-top: 12px;">
         <strong>공제 혜택 이용 조건</strong>
         공제 혜택은 가입 3개월 후부터 적용됩니다. 소액대출은 가입 6개월 후부터 협회 추천과 공제교육을 이수한 뒤 신청할 수 있습니다. 장기입원수당은 연 20만 원 한도(1일 4만 원, 최대 5일), 경조사수당은 연 1회 지급됩니다.
@@ -4589,8 +4741,9 @@
         <p>배달라이더협회(이하 ‘협회’)는 이 홈페이지를 찾아 주신 분들의 개인정보를 소중히 다룹니다. 아래와 같이 알려 드립니다.</p>
         <h3>1. 홈페이지에서 수집하는 개인정보</h3>
         <p>본 홈페이지(phdra26.github.io)는 별도 서버를 두지 않으며, 방문자의 개인정보를 자체적으로 수집하거나 저장하지 않습니다. 이름·연락처 등을 입력받는 칸도 홈페이지 안에는 두지 않았습니다.</p>
-        <h3>2. 브라우저에만 남는 정보</h3>
+        <h3>2. 브라우저에 남는 정보와 익명 통계</h3>
         <p>혜택 카드의 ‘관심 체크’는 방문하신 브라우저의 로컬 저장소(localStorage)에만 보관되고, 협회나 외부 서버로 전송되지 않습니다. 마지막으로 보던 탭은 같은 브라우저 세션(sessionStorage)에서만 기억합니다. 이 값들은 방문자가 브라우저 데이터를 지우면 함께 사라지며, 협회는 열람할 수 없습니다.</p>
+        <p>다만 어떤 혜택을 몇 개 골랐는지, ‘바로 문의하기’를 눌렀는지와 같은 익명 이용 통계가 구글 애널리틱스 4(Google Analytics 4)에 기록됩니다. 통계에는 이름·연락처·문의 내용 같은 개인정보가 담기지 않으며, 협회는 개별 방문자를 확인하는 데 쓰지 않습니다. 관심 혜택과 문의 내용은 방문자가 직접 ‘협회에 바로 보내기’를 눌렀을 때만 협회 구글폼으로 접수됩니다.</p>
         <h3>3. 정회원 가입 신청서</h3>
         <p>정회원 가입 신청은 협회가 운영하는 구글폼(Google Forms)으로 접수하며, 신청서를 통해 다음 정보를 수집합니다.</p>
         <ul>
@@ -4603,7 +4756,7 @@
         <p>네이버 카페, 인스타그램, 유튜브로 이동하는 링크를 누르면 각 서비스의 개인정보 처리방침이 적용됩니다. 해당 서비스에서 남기는 정보는 협회가 관리하지 않습니다.</p>
         <h3>5. 문의 · 권리 행사</h3>
         <p>개인정보의 열람·정정·삭제를 원하시면 이메일 <a href="mailto:phdra26@gmail.com">phdra26@gmail.com</a> 또는 인스타그램 DM(@phdra26)으로 알려 주세요.</p>
-        <p class="modal-meta">시행일: 2026년 12월 13일</p>
+        <p class="modal-meta">시행일: 2026년 12월 14일</p>
       </div>
     </div>
   </div>
@@ -4756,15 +4909,111 @@
       // Benefit interest toggles
       var cards = document.querySelectorAll(".benefit-card");
       var countEl = document.getElementById("interest-count");
+      var summaryEl = document.getElementById("interest-summary");
+      var summaryEmpty = document.getElementById("interest-empty");
+      var summaryCountEl = document.getElementById("interest-summary-count");
+      var summaryTags = document.getElementById("interest-tags");
+      var summaryFigures = document.getElementById("interest-figures");
+      var summaryResetBtn = document.getElementById("interest-reset");
+      var summaryInquiryBtn = document.getElementById("interest-inquiry-btn");
 
-      function getSelectedLabels() {
+      // 혜택별 금액·조건 (공개 안내 문구와 같은 사실 기준)
+      var BENEFIT_INFO = {
+        phdra_interest_1: { name: "명절선물", tag: "🎁 명절선물", kind: "item" },
+        phdra_interest_2: { name: "생일축하금", tag: "🎂 생일축하금", kind: "cash", amount: 50000 },
+        phdra_interest_3: { name: "협회 단체복", tag: "🧥 협회 단체복", kind: "item" },
+        phdra_interest_4: { name: "장기입원수당", tag: "🏥 장기입원수당", kind: "cash", amount: 200000 },
+        phdra_interest_5: { name: "소액대출 지원", tag: "💳 소액대출 지원", kind: "loan" },
+        phdra_interest_6: { name: "재해사망위로금", tag: "🛡️ 재해사망위로금", kind: "grant" },
+        phdra_interest_7: { name: "경조사수당", tag: "💐 경조사수당", kind: "cash", amount: 200000 },
+        phdra_interest_8: { name: "치료 지원 협력", tag: "🩺 치료 지원 협력", kind: "item" },
+        phdra_interest_9: { name: "지역사회 봉사활동", tag: "🤝 지역사회 봉사활동", kind: "item" }
+      };
+
+      function getSelectedKeys() {
         var list = [];
         cards.forEach(function (card) {
-          if (localStorage.getItem(card.getAttribute("data-key")) === "1") {
-            list.push(card.getAttribute("data-label"));
-          }
+          var key = card.getAttribute("data-key");
+          if (localStorage.getItem(key) === "1") list.push(key);
         });
         return list;
+      }
+
+      function getSelectedLabels() {
+        return getSelectedKeys().map(function (key) {
+          return (BENEFIT_INFO[key] || {}).name || "";
+        }).filter(function (name) { return name; });
+      }
+
+      function manwon(won) {
+        var value = won / 10000;
+        return (Math.round(value * 10) / 10).toLocaleString("ko-KR") + "만 원";
+      }
+
+      // 선택한 혜택을 사실관계에 맞게 요약한다 (과장 없이 한도·조건 그대로)
+      function renderSummary() {
+        var selected = getSelectedKeys();
+        var n = selected.length;
+        if (summaryEl) summaryEl.setAttribute("data-count", String(n));
+        if (summaryCountEl) summaryCountEl.textContent = n + "개";
+        if (!summaryTags || !summaryFigures) return;
+        if (n === 0) {
+          summaryTags.innerHTML = "";
+          summaryFigures.innerHTML = "";
+          return;
+        }
+
+        var tags = [];
+        var cashTotal = 0;
+        var cashParts = [];
+        var detailLines = [];
+        var itemNames = [];
+
+        selected.forEach(function (key) {
+          var info = BENEFIT_INFO[key];
+          if (!info) return;
+          tags.push('<span class="is-tag">' + info.tag + "</span>");
+          if (info.kind === "cash") {
+            cashTotal += info.amount;
+            cashParts.push(info.name + " " + manwon(info.amount));
+            if (key === "phdra_interest_2") {
+              detailLines.push("생일축하금: 베이커리 5만 원 상품권 · 2027년 1월부터 지급");
+            } else if (key === "phdra_interest_4") {
+              detailLines.push("장기입원수당: 입원 4일차부터 1일 4만 원(최대 5일) · 연 20만 원 한도");
+            } else if (key === "phdra_interest_7") {
+              detailLines.push("경조사수당: 연 1회 20만 원 지원");
+            }
+          } else if (info.kind === "loan") {
+            detailLines.push("<strong>소액대출 최대 300만 원</strong>(연 3%, 24개월 상환) · 가입 6개월 후부터, 협회 추천과 공제교육 이수 필요");
+          } else if (info.kind === "grant") {
+            detailLines.push("<strong>재해사망위로금 300만 원</strong> · 재해 사망 시 지급");
+          } else {
+            itemNames.push(info.name);
+          }
+        });
+
+        var html = "";
+        if (cashTotal > 0) {
+          html += '<p class="is-money">수당·상품권 연 최대 <strong>' + manwon(cashTotal) + "</strong></p>";
+          html += '<p class="is-cond">' + cashParts.join(" + ") + " · 연 한도 기준</p>";
+        } else {
+          html += '<p class="is-cond">체크한 혜택은 정액 수당이 아니라 조건에 따라 지원·안내되는 항목입니다.</p>';
+        }
+
+        var lines = detailLines.slice();
+        if (itemNames.length) {
+          lines.push("<strong>" + itemNames.join(" · ") + "</strong> · 현물·서비스로 별도 안내");
+        }
+        if (lines.length) {
+          html += '<ul class="is-list">' + lines.map(function (line) {
+            return "<li>" + line + "</li>";
+          }).join("") + "</ul>";
+        }
+
+        html += '<p class="is-cond">수당·상품권은 가입 3개월 후부터 조건을 충족할 때 지급되며, 공제 혜택은 노동공제연합 풀빵 공제 약관을 따릅니다.</p>';
+
+        summaryTags.innerHTML = tags.join("");
+        summaryFigures.innerHTML = html;
       }
 
       function refreshCount() {
@@ -4773,11 +5022,13 @@
           var key = card.getAttribute("data-key");
           var on = localStorage.getItem(key) === "1";
           card.classList.toggle("checked", on);
+          card.setAttribute("aria-pressed", on ? "true" : "false");
           var badge = card.querySelector(".b-check");
           if (badge) badge.textContent = on ? "관심 ✓" : "체크";
           if (on) n += 1;
         });
         if (countEl) countEl.textContent = "관심 체크 " + n + " / " + cards.length;
+        renderSummary();
       }
 
       function toggleCard(card) {
@@ -4785,6 +5036,15 @@
         var next = localStorage.getItem(key) === "1" ? "0" : "1";
         localStorage.setItem(key, next);
         refreshCount();
+        if (typeof gtag === "function") {
+          try {
+            gtag("event", "benefit_interest_check", {
+              benefit_name: (BENEFIT_INFO[key] || {}).name || card.getAttribute("data-label") || "",
+              checked: next === "1",
+              selected_count: getSelectedKeys().length
+            });
+          } catch (e) {}
+        }
       }
 
       cards.forEach(function (card) {
@@ -4798,6 +5058,55 @@
           }
         });
       });
+
+      if (summaryResetBtn) {
+        summaryResetBtn.addEventListener("click", function () {
+          cards.forEach(function (card) {
+            localStorage.setItem(card.getAttribute("data-key"), "0");
+          });
+          refreshCount();
+          if (typeof gtag === "function") {
+            try {
+              gtag("event", "benefit_interest_reset", {});
+            } catch (e) {}
+          }
+        });
+      }
+
+      // 선택한 혜택 → 한 줄 문의 폼으로 이동 + 자동 채우기
+      if (summaryInquiryBtn) {
+        summaryInquiryBtn.addEventListener("click", function () {
+          var names = getSelectedLabels();
+          activateTab("fees");
+
+          var chip = document.querySelector('.qi-chip[data-qi-cat="가입 문의"]');
+          if (chip) chip.click();
+
+          var body = document.getElementById("qi-body");
+          if (body) {
+            var line = "관심 혜택: " + names.join(", ") + "\n가입 조건이나 신청 방법이 궁금합니다.";
+            var current = (body.value || "").trim();
+            body.value = current && current.indexOf("관심 혜택:") !== 0 ? line + "\n" + current : line;
+            if (body.focus) body.focus({ preventScroll: true });
+            try {
+              body.setSelectionRange(body.value.length, body.value.length);
+            } catch (e) {}
+          }
+
+          var target = document.getElementById("quick-inquiry");
+          if (target && target.scrollIntoView) {
+            setTimeout(function () {
+              target.scrollIntoView({ behavior: "smooth", block: "start" });
+            }, 60);
+          }
+
+          if (typeof gtag === "function") {
+            try {
+              gtag("event", "benefit_inquiry_jump", { selected_count: names.length });
+            } catch (e) {}
+          }
+        });
+      }
 
       refreshCount();
 
