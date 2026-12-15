@@ -3553,7 +3553,7 @@
         <span class="badge-est">공식 홈페이지</span>
       </div>
       <h1>배달라이더협회 <span>공식 홈페이지</span></h1>
-      <p class="hero-sub">정회원 9가지 혜택 · 회비 안내 · 활동 소식 · 가입 신청을 한눈에 확인하세요. 2026년 5월 26일 창립, 경북 포항 지역을 중심으로 활동하는 배달라이더의 권익 보호와 안전한 배달 문화를 함께 만드는 비영리 자율단체입니다.</p>
+      <p class="hero-sub">정회원 10가지 혜택 · 회비 안내 · 활동 소식 · 가입 신청을 한눈에 확인하세요. 2026년 5월 26일 창립, 경북 포항 지역을 중심으로 활동하는 배달라이더의 권익 보호와 안전한 배달 문화를 함께 만드는 비영리 자율단체입니다.</p>
       <div class="hero-stats">
         <div class="stat-box">
           <span class="stat-label">가입비 (최초 1회)</span>
@@ -3565,13 +3565,13 @@
         </div>
         <div class="stat-box">
           <span class="stat-label">정회원 혜택</span>
-          <span class="stat-val">9가지</span>
+          <span class="stat-val">10가지</span>
         </div>
       </div>
     </section>
 
     <nav class="tabs" role="tablist" aria-label="협회 안내 메뉴">
-      <button class="tab-btn active" type="button" data-tab="benefits">혜택 9가지</button>
+      <button class="tab-btn active" type="button" data-tab="benefits">혜택 10가지</button>
       <button class="tab-btn" type="button" data-tab="happy">행복한끼</button>
       <button class="tab-btn" type="button" data-tab="fees">회비 · FAQ</button>
       <button class="tab-btn" type="button" data-tab="press">활동 · 언론</button>
@@ -3591,8 +3591,8 @@
     <!-- Tab 1: Benefits -->
     <section id="panel-benefits" class="panel active">
       <div class="sec-head">
-        <h2 class="sec-title">정회원 9가지 혜택</h2>
-        <span class="interest-pill" id="interest-count">내 관심 혜택 0 / 9</span>
+        <h2 class="sec-title">정회원 10가지 혜택</h2>
+        <span class="interest-pill" id="interest-count">내 관심 혜택 0 / 10</span>
       </div>
       <div class="grid grid-2" id="benefits-grid">
         <div class="card benefit-card" data-key="phdra_interest_1" data-label="명절선물(설)" role="button" tabindex="0">
@@ -3681,16 +3681,27 @@
           </div>
           <span class="b-check">체크</span>
         </div>
+
+        <div class="card benefit-card" data-key="phdra_interest_10" data-label="사고 위로금" role="button" tabindex="0">
+          <div class="b-num">10</div>
+          <div class="b-body">
+            <p class="b-title">🩹 사고 위로금</p>
+            <p class="b-desc">연 1회 20만 원 · 단순 염좌를 제외한 사고로 골절·인대 손상 등 수술·깁스 치료가 필요할 때</p>
+            <span class="b-cond">회비 3개월 · 봉사 3회 · 운영위 심의</span>
+            <span class="b-cond">협회 자체 재정 지급 · 풀빵 입원 공제와 별도</span>
+          </div>
+          <span class="b-check">체크</span>
+        </div>
       </div>
 
       <div class="interest-summary" id="interest-summary" data-count="0">
-        <p class="is-empty" id="interest-empty">💡 관심 있는 혜택을 체크하면 요약과 바로 문의하기가 열립니다. (가입 시 9가지 혜택 모두 적용)</p>
+        <p class="is-empty" id="interest-empty">💡 관심 있는 혜택을 체크하면 요약과 바로 문의하기가 열립니다. (정회원이 되면 10가지 혜택 모두 대상이며, 사고 위로금은 운영위 심사 후 지급)</p>
         <div class="is-body" id="interest-body">
           <div class="is-head">
             <span class="is-head-title">관심 표시한 혜택 <strong id="interest-summary-count">0개</strong></span>
             <button class="is-reset" type="button" id="interest-reset">초기화</button>
           </div>
-          <p class="is-notice">정회원이 되시면 9가지 혜택을 모두 받으실 수 있어요. 아래는 그중 특히 궁금한 항목만 모아 본 내용입니다.</p>
+          <p class="is-notice">정회원이 되시면 10가지 혜택의 대상이 됩니다(사고 위로금은 조건 충족 후 운영위 심사). 아래는 그중 특히 궁금한 항목만 모아 본 내용입니다.</p>
           <div class="is-tags" id="interest-tags"></div>
           <div class="is-figures" id="interest-figures"></div>
           <button class="is-cta" type="button" id="interest-inquiry-btn">💬 관심 혜택 중심으로 문의하기</button>
@@ -3701,6 +3712,7 @@
         <strong>공제 혜택 이용 조건</strong>
         공제 혜택은 가입 3개월 후부터 적용됩니다. 소액대출은 가입 6개월 후부터 협회 추천과 공제교육을 이수한 뒤 신청할 수 있습니다. 장기입원수당은 연 20만 원 한도(1일 4만 원, 최대 5일), 경조사수당은 연 1회 지급됩니다.
         <span style="display: block; margin-top: 6px; font-size: 12px; color: var(--text-muted);">※ 공제 혜택은 노동공제연합 풀빵 공제 약관에 따라 지급됩니다.</span>
+        <span style="display: block; margin-top: 6px; font-size: 12px; color: var(--text-muted);">※ <strong>사고 위로금(10번)</strong>은 풀빵 공제 혜택이 아니라 <strong>협회 자체 재정으로 별도 지급</strong>합니다. 단순 염좌를 제외한 사고로 진단받아 골절·인대 손상 등으로 수술·깁스 치료가 필요하고, 회비 3개월 이상 납부 · 협회 봉사활동 3회 이상 참여 · 운영위원회 재적 위원 과반수 찬성을 모두 충족해야 연 1회 20만 원을 지급합니다. 제출 서류는 심사 목적으로만 사용하고 외부에 공개하지 않으며, 재정 공개 시에도 개인정보·진단 내용 없이 지급 금액만 공개합니다.</span>
       </div>
 
       <div class="sec-head" style="margin-top: 18px;">
@@ -3746,7 +3758,7 @@
 
       <div class="note-box" style="margin-top: 12px;">
         <strong>추가 혜택은 이렇게 운영됩니다</strong>
-        위 9가지 정회원 혜택과 별도로 운영되는 프로그램입니다. 적립공제는 협회가 직접 지급·보장하는 혜택이 아니라 <strong>노동공제연합 풀빵 공제 프로그램의 운영 기준·약관에 따라 운영</strong>되며, 중도 해지와 세부 약정 조건은 모집 공지 시 별도로 안내드립니다. 비상금고는 현재 운영하지 않고 수시로 운영하며, 적립공제·여가활동 지원의 신청 시기·대상은 협회 공지(네이버 카페 · 인스타그램)로 안내드립니다.
+        위 10가지 정회원 혜택과 별도로 운영되는 프로그램입니다. 적립공제는 협회가 직접 지급·보장하는 혜택이 아니라 <strong>노동공제연합 풀빵 공제 프로그램의 운영 기준·약관에 따라 운영</strong>되며, 중도 해지와 세부 약정 조건은 모집 공지 시 별도로 안내드립니다. 비상금고는 현재 운영하지 않고 수시로 운영하며, 적립공제·여가활동 지원의 신청 시기·대상은 협회 공지(네이버 카페 · 인스타그램)로 안내드립니다.
       </div>
     </section>
 
@@ -3780,6 +3792,10 @@
           <div class="faq-item">
             <button class="faq-q" type="button">Q. 가입 신청 후 혜택은 언제부터 적용되나요?</button>
             <div class="faq-a">신청서 제출만으로 바로 부여되지 않고, 협회의 가입 확인·승인 절차와 가입비·회비 납부 확인이 완료되어 정회원으로 등록된 시점부터 적용됩니다. 다만 공제 혜택(명절선물·장기입원수당·소액대출·재해사망위로금·경조사수당)은 가입 3개월 후부터 적용되고, 소액대출은 가입 6개월 후부터 협회 추천과 공제교육을 이수한 뒤 신청할 수 있습니다.</div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button">Q. 사고 위로금은 어떻게 받나요?</button>
+            <div class="faq-a">단순 염좌를 제외한 사고로 진단받아 골절·인대 손상 등으로 수술이나 깁스 등 치료가 필요한 경우 신청할 수 있습니다. 회비 3개월 이상 납부와 협회 봉사활동 3회 이상 참여를 모두 충족한 정회원이 대상이며, 운영위원회 심사에서 재적 운영위원 과반수가 찬성하면 연 1회(1월~12월 기준) 20만 원을 협회 자체 재정으로 지급합니다. 풀빵 입원 공제와는 별도로 지급되고, 제출하신 서류는 심사 목적으로만 사용하며 외부에 공개하지 않습니다.</div>
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button">Q. 월 회비 납부일과 납부 방식은 어떻게 되나요?</button>
@@ -3841,7 +3857,7 @@
             </li>
             <li class="step-item">
               <span class="step-badge">3</span>
-              <span>정회원 9가지 혜택과 협회 공식 공지·교육 일정을 함께 받아보실 수 있습니다.</span>
+              <span>정회원 10가지 혜택과 협회 공식 공지·교육 일정을 함께 받아보실 수 있습니다.</span>
             </li>
           </ul>
         </div>
@@ -4719,7 +4735,7 @@
             <li><button type="button" data-modal-open="about">협회 소개</button></li>
             <li><button type="button" data-tab-jump="happy">행복한끼 지원사업</button></li>
             <li><a href="https://phdra26.github.io/donate.html" target="_blank" rel="noopener noreferrer">💛 협회 후원하기</a></li>
-            <li><button type="button" data-tab-jump="benefits">정회원 9가지 혜택</button></li>
+            <li><button type="button" data-tab-jump="benefits">정회원 10가지 혜택</button></li>
             <li><button type="button" data-tab-jump="fees">회비 · FAQ</button></li>
             <li><button type="button" data-tab-jump="press">활동 · 언론</button></li>
             <li><button type="button" data-tab-jump="press" data-jump-to="history-section">2026년 협회 연혁</button></li>
@@ -4903,7 +4919,7 @@
 
         <div class="modal-actions">
           <a class="modal-cta" href="https://forms.gle/fjiq39TXG8zCv5Zh7" target="_blank" rel="noopener">정회원 가입 신청하기 →</a>
-          <button class="modal-sub" type="button" data-tab-jump="benefits">혜택 9가지 보기</button>
+          <button class="modal-sub" type="button" data-tab-jump="benefits">혜택 10가지 보기</button>
         </div>
 
         <p class="ab-contact">
@@ -5035,7 +5051,7 @@
       <p class="dr-group">협회 안내</p>
       <button class="dr-item" type="button" data-tab-jump="benefits">
         <span class="dr-ico" aria-hidden="true">🏠</span>
-        <span class="dr-txt">홈<span class="dr-note">정회원 혜택 9가지</span></span>
+        <span class="dr-txt">홈<span class="dr-note">정회원 혜택 10가지</span></span>
       </button>
       <button class="dr-item" type="button" data-modal-open="about">
         <span class="dr-ico" aria-hidden="true">ℹ️</span>
@@ -5163,7 +5179,8 @@
         phdra_interest_6: { name: "재해사망위로금", tag: "🛡️ 재해사망위로금", kind: "grant" },
         phdra_interest_7: { name: "경조사수당", tag: "💐 경조사수당", kind: "cash", amount: 200000 },
         phdra_interest_8: { name: "치료 지원 협력", tag: "🩺 치료 지원 협력", kind: "item" },
-        phdra_interest_9: { name: "지역사회 봉사활동", tag: "🤝 지역사회 봉사활동", kind: "item" }
+        phdra_interest_9: { name: "지역사회 봉사활동", tag: "🤝 지역사회 봉사활동", kind: "item" },
+        phdra_interest_10: { name: "사고 위로금", tag: "🩹 사고 위로금", kind: "grant", amount: 200000 }
       };
 
       function getSelectedKeys() {
@@ -5223,7 +5240,12 @@
           } else if (info.kind === "loan") {
             detailLines.push("<strong>소액대출 최대 300만 원</strong>(연 3%, 24개월 상환) · 가입 6개월 후부터, 협회 추천과 공제교육 이수 필요");
           } else if (info.kind === "grant") {
-            detailLines.push("<strong>재해사망위로금 300만 원</strong> · 재해 사망 시 지급");
+            if (key === "phdra_interest_6") {
+              detailLines.push("<strong>재해사망위로금 300만 원</strong> · 재해 사망 시 지급");
+            } else if (key === "phdra_interest_10") {
+              detailLines.push("<strong>사고 위로금 20만 원</strong> · 연 1회(1~12월 기준) · 협회 자체 재정으로 지급, 풀빵 입원 공제와 별도");
+              detailLines.push("지급 조건: 단순 염좌를 제외한 사고로 진단받아 골절·인대 손상 등으로 수술 또는 깁스 등 치료가 필요 · 회비 3개월 이상 납부 · 협회 봉사활동 3회 이상 참여 · 운영위원회 재적 운영위원 과반수 찬성");
+            }
           } else if (key === "phdra_interest_1") {
             giftPicked = true;
           } else {
@@ -5233,7 +5255,7 @@
 
         var html = "";
         if (cashTotal > 0) {
-          html += '<p class="is-money">표시한 항목 기준 연 최대 <strong>' + manwon(cashTotal) + "</strong> · 가입 시 9가지 모두 적용</p>";
+          html += '<p class="is-money">표시한 항목 기준 연 최대 <strong>' + manwon(cashTotal) + "</strong> · 가입 시 10가지 모두 적용 대상(사고 위로금은 운영위 심사 후 지급)</p>";
           html += '<p class="is-cond">' + cashParts.join(" + ") + " · 연 한도 기준</p>";
         } else {
           html += '<p class="is-cond">체크한 혜택은 정액 수당이 아니라 조건에 따라 지원·안내되는 항목입니다.</p>';
@@ -5253,7 +5275,7 @@
           }).join("") + "</ul>";
         }
 
-        html += '<p class="is-cond">수당·상품권은 가입 3개월 후부터 조건을 충족할 때 지급되며, 공제 혜택은 노동공제연합 풀빵 공제 약관을 따릅니다.</p>';
+        html += '<p class="is-cond">수당·상품권은 가입 3개월 후부터 조건을 충족할 때 지급되며, 공제 혜택은 노동공제연합 풀빵 공제 약관을 따릅니다.' + (selected.indexOf("phdra_interest_10") !== -1 ? " 사고 위로금은 풀빵 공제가 아니라 협회 자체 재정에서 별도로 지급되며, 운영위원회 심사를 거쳐 지급됩니다." : "") + '</p>';
 
         summaryTags.innerHTML = tags.join("");
         summaryFigures.innerHTML = html;
