@@ -341,6 +341,221 @@
       box-shadow: 0 2px 10px rgba(15, 35, 66, 0.04);
     }
 
+    /* 연 회비 vs 정회원 혜택 비교 박스 */
+    .cmp-box {
+      margin: 2px 0 12px;
+      padding: 15px 14px 13px;
+      border-radius: 18px;
+      background: linear-gradient(158deg, #0F2342 0%, #17407A 100%);
+      border: 1px solid rgba(217, 164, 65, 0.6);
+      box-shadow: 0 12px 26px rgba(15, 35, 66, 0.18);
+      color: #E8F0FB;
+    }
+
+    .cmp-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 9px;
+    }
+
+    .cmp-tag {
+      font-size: 11px;
+      font-weight: 800;
+      color: #0F2342;
+      background: var(--gold-bright);
+      border-radius: 999px;
+      padding: 4px 10px;
+      white-space: nowrap;
+    }
+
+    .cmp-top-note {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #BFD0E6;
+      white-space: nowrap;
+    }
+
+    .cmp-fee-label {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 700;
+      color: #BFD0E6;
+    }
+
+    .cmp-fee-main {
+      margin: 2px 0 0;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cmp-num {
+      font-family: "JetBrains Mono", "Pretendard", sans-serif;
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.1;
+      color: #FFFFFF;
+      letter-spacing: -0.5px;
+    }
+
+    .cmp-unit {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--gold-bright);
+      margin-left: 1px;
+    }
+
+    .cmp-day {
+      font-size: 12px;
+      font-weight: 800;
+      color: #0F2342;
+      background: var(--gold-bright);
+      border-radius: 999px;
+      padding: 4px 10px;
+      white-space: nowrap;
+    }
+
+    .cmp-fee-sub {
+      margin: 6px 0 0;
+      font-size: 12px;
+      line-height: 1.5;
+      color: #C6D5E9;
+      word-break: keep-all;
+    }
+
+    .cmp-div {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 12px 0 10px;
+    }
+
+    .cmp-div::before,
+    .cmp-div::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .cmp-div span {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      border: 1px solid rgba(217, 164, 65, 0.6);
+      background: rgba(217, 164, 65, 0.14);
+      border-radius: 999px;
+      padding: 3px 10px;
+      white-space: nowrap;
+    }
+
+    .cmp-list {
+      display: grid;
+      gap: 7px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .cmp-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 9px 10px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .cmp-ico {
+      flex: 0 0 auto;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .cmp-item-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .cmp-item-title {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 800;
+      color: #FFFFFF;
+      word-break: keep-all;
+    }
+
+    .cmp-item-amt {
+      color: var(--gold-bright);
+      font-family: "JetBrains Mono", "Pretendard", sans-serif;
+      font-weight: 800;
+    }
+
+    .cmp-item-desc {
+      margin: 2px 0 0;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: #C2D1E6;
+      word-break: keep-all;
+    }
+
+    .cmp-sum {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, rgba(217, 164, 65, 0.22), rgba(242, 193, 78, 0.1));
+      border: 1px solid rgba(242, 193, 78, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px 10px;
+      flex-wrap: wrap;
+    }
+
+    .cmp-sum-k {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #E8F0FB;
+    }
+
+    .cmp-sum-v {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--gold-bright);
+      font-family: "JetBrains Mono", "Pretendard", sans-serif;
+    }
+
+    .cmp-sum small {
+      display: block;
+      width: 100%;
+      font-family: "Pretendard", sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      color: #C2D1E6;
+    }
+
+    .cmp-note {
+      margin: 9px 0 0;
+      font-size: 11px;
+      line-height: 1.6;
+      color: #A9BED7;
+      word-break: keep-all;
+    }
+
+    .cmp-link {
+      display: block;
+      text-align: center;
+      margin: 10px 2px 0;
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--brand-deep);
+      text-decoration: none;
+    }
+
     /* Benefit item */
     .benefit-card {
       display: flex;
@@ -3594,6 +3809,56 @@
         <h2 class="sec-title">정회원 10가지 혜택</h2>
         <span class="interest-pill" id="interest-count">내 관심 혜택 0 / 10</span>
       </div>
+      <div class="cmp-box" role="note" aria-label="연 회비와 정회원 혜택 비교">
+        <div class="cmp-top">
+          <span class="cmp-tag">연 회비 vs 혜택</span>
+          <span class="cmp-top-note">정회원 10가지 혜택</span>
+        </div>
+        <p class="cmp-fee-label">1년 회비</p>
+        <p class="cmp-fee-main">
+          <span><span class="cmp-num">192,000</span><span class="cmp-unit">원</span></span>
+          <span class="cmp-day">하루 약 526원</span>
+        </p>
+        <p class="cmp-fee-sub">월 16,000원 × 12개월 = 협회 운영 회비 10,000원 + 공제조합 납부금 6,000원</p>
+        <div class="cmp-div"><span>이 회비로 받는 것</span></div>
+        <ul class="cmp-list">
+          <li class="cmp-item">
+            <span class="cmp-ico" aria-hidden="true">🎁</span>
+            <div class="cmp-item-body">
+              <p class="cmp-item-title">매년 기본 수령 <span class="cmp-item-amt">약 8만 5천 원</span> + 협회 단체복</p>
+              <p class="cmp-item-desc">설 명절선물 약 3만 5천 원 상당 + 생일축하금 5만 원(2027년 1월부터)</p>
+            </div>
+          </li>
+          <li class="cmp-item">
+            <span class="cmp-ico" aria-hidden="true">🩹</span>
+            <div class="cmp-item-body">
+              <p class="cmp-item-title">사고·입원·경조사 <span class="cmp-item-amt">각 최대 20만 원</span></p>
+              <p class="cmp-item-desc">사고 위로금 20만 원(연 1회·협회 자체) · 장기입원수당 연 20만 원 한도 · 경조사수당 20만 원(연 1회)</p>
+            </div>
+          </li>
+          <li class="cmp-item">
+            <span class="cmp-ico" aria-hidden="true">💳</span>
+            <div class="cmp-item-body">
+              <p class="cmp-item-title">소액대출 <span class="cmp-item-amt">최대 300만 원</span> · 재해사망위로금 <span class="cmp-item-amt">300만 원</span></p>
+              <p class="cmp-item-desc">소액대출은 연 3%·24개월 상환, 가입 6개월 후 추천·공제교육 이수 후 신청</p>
+            </div>
+          </li>
+          <li class="cmp-item">
+            <span class="cmp-ico" aria-hidden="true">🩺</span>
+            <div class="cmp-item-body">
+              <p class="cmp-item-title">치료 지원 · 지역사회 봉사활동</p>
+              <p class="cmp-item-desc">미소웰한의원 치료 지원 협력 · 포항 지역사회와 함께하는 공익 나눔 활동</p>
+            </div>
+          </li>
+        </ul>
+        <div class="cmp-sum">
+          <span class="cmp-sum-k">조건을 모두 채운 경우 연 최대</span>
+          <span class="cmp-sum-v">약 68만 5천 원 상당</span>
+          <small>단체복 · 소액대출 · 재해사망위로금은 위 금액에 포함하지 않았습니다.</small>
+        </div>
+        <p class="cmp-note">※ 명절선물은 설 1회 약 3만 5천 원 상당 현물로 가입 3개월 후부터, 생일축하금은 2027년 1월부터 지급합니다. 사고 위로금은 회비 3개월 이상 납부·봉사 3회 이상 참여·운영위 심의를 모두 충족해야 연 1회 20만 원을 협회 자체 재정으로 지급하며, 장기입원수당·경조사수당·재해사망위로금은 가입 3개월 후 노동공제연합 풀빵 공제 약관에 따라 지급됩니다. 소액대출은 가입 6개월 후 협회 추천과 공제교육을 이수한 뒤 신청할 수 있습니다. 가입비 10,000원은 최초 1회 별도입니다.</p>
+      </div>
+
       <div class="grid grid-2" id="benefits-grid">
         <div class="card benefit-card" data-key="phdra_interest_1" data-label="명절선물(설)" role="button" tabindex="0">
           <div class="b-num">1</div>
@@ -3783,7 +4048,15 @@
             </div>
             <div class="fee-v">16,000원</div>
           </div>
+          <div class="fee-row">
+            <div>
+              <div class="fee-k">연 회비</div>
+              <div class="fee-sub">월 회비 16,000원 × 12개월 · 하루 약 526원</div>
+            </div>
+            <div class="fee-v">192,000원</div>
+          </div>
         </div>
+        <a class="cmp-link" href="#panel-benefits" data-tab-jump="benefits">연 192,000원으로 받는 혜택 비교해서 보기 →</a>
 
         <div class="sec-head" style="margin-top: 8px;">
           <h2 class="sec-title">자주 묻는 질문 (FAQ)</h2>
