@@ -1182,11 +1182,16 @@
       color: var(--text);
     }
 
+    /* 박스 제목(첫 strong)만 한 줄을 차지하고, 본문 속 강조는 문장 흐름을 유지 */
     .note-box strong {
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .note-box > strong:first-child {
       display: block;
       margin-bottom: 4px;
       font-size: 14px;
-      color: var(--navy);
     }
 
     /* Activity & Press */
