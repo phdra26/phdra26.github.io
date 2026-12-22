@@ -228,6 +228,67 @@
       color: var(--brand);
     }
 
+    .hero-tool {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      background: #FFFFFF;
+      border: 1px solid rgba(29, 111, 232, 0.30);
+      border-radius: 12px;
+      color: var(--text);
+      text-decoration: none;
+      box-shadow: 0 2px 8px rgba(15, 35, 66, 0.05);
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .hero-tool:hover,
+    .hero-tool:focus-visible {
+      border-color: var(--brand);
+      background: #F5F9FF;
+    }
+
+    .hero-tool:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    .hero-tool-ico {
+      flex: 0 0 auto;
+      font-size: 18px;
+      line-height: 1;
+    }
+
+    .hero-tool-body {
+      display: flex;
+      flex: 1 1 auto;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .hero-tool-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .hero-tool-note {
+      margin-top: 1px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    .hero-tool-go {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--brand);
+      white-space: nowrap;
+    }
+
     /* Tabs */
     .tabs {
       margin: 16px 0 14px;
@@ -3803,6 +3864,14 @@
           <span class="stat-val">10가지</span>
         </div>
       </div>
+      <a class="hero-tool" href="https://phdra26.github.io/rider-income-log/" target="_blank" rel="noopener" title="운행·수입 일지 — 무료 웹 도구 · 기기 저장">
+        <span class="hero-tool-ico" aria-hidden="true">🧾</span>
+        <span class="hero-tool-body">
+          <span class="hero-tool-title">운행·수입 일지</span>
+          <span class="hero-tool-note">무료 웹 도구 · 기기 저장</span>
+        </span>
+        <span class="hero-tool-go" aria-hidden="true">열기 →</span>
+      </a>
     </section>
 
     <nav class="tabs" role="tablist" aria-label="협회 안내 메뉴">
@@ -5041,6 +5110,7 @@
             <li><button type="button" data-tab-jump="fees">회비 · FAQ</button></li>
             <li><button type="button" data-tab-jump="press">활동 · 언론</button></li>
             <li><button type="button" data-tab-jump="press" data-jump-to="history-section">2026년 협회 연혁</button></li>
+            <li><a href="https://phdra26.github.io/rider-income-log/" target="_blank" rel="noopener" title="운행·수입 일지 — 무료 웹 도구 · 기기 저장">🧾 운행·수입 일지</a></li>
           </ul>
         </div>
 
