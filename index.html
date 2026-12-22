@@ -1301,6 +1301,97 @@
       color: var(--text-muted);
     }
 
+    .act-card--photo {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .act-body {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+
+    .act-photo {
+      flex: 0 0 112px;
+      display: block;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--surface-muted);
+    }
+
+    .act-photo img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      object-position: 50% 38%;
+    }
+
+    .act-link {
+      margin-top: 10px;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 11px;
+      background: var(--surface-muted);
+      border: 1px solid rgba(29, 111, 232, 0.30);
+      border-radius: 10px;
+      color: var(--text);
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .act-link:hover,
+    .act-link:focus-visible {
+      border-color: var(--brand);
+      background: #F5F9FF;
+    }
+
+    .act-link:focus-visible {
+      outline: 2px solid var(--brand);
+      outline-offset: 2px;
+    }
+
+    .act-link-ico {
+      flex: 0 0 auto;
+      font-size: 16px;
+      line-height: 1;
+    }
+
+    .act-link-body {
+      display: flex;
+      flex: 1 1 auto;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .act-link-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .act-link-url {
+      margin-top: 1px;
+      font-family: "JetBrains Mono", sans-serif;
+      font-size: 10.5px;
+      color: var(--text-muted);
+      line-height: 1.35;
+      overflow-wrap: anywhere;
+    }
+
+    .act-link-go {
+      flex: 0 0 auto;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--brand);
+      white-space: nowrap;
+    }
+
     .filter-row {
       display: flex;
       gap: 6px;
@@ -4503,7 +4594,7 @@
 
       <div class="sec-head" style="margin-top: 18px;">
         <h2 class="sec-title">현장 활동 사진</h2>
-        <span class="interest-pill">17장</span>
+        <span class="interest-pill">20장</span>
       </div>
       <div class="hm-gallery">
         <figure class="hm-shot hm-shot--wide">
@@ -4602,6 +4693,24 @@
           </a>
           <figcaption>대문 앞에서 반찬을 전달하는 라이더</figcaption>
         </figure>
+        <figure class="hm-shot hm-shot--tall">
+          <a href="assets/happy-meal/19-door-handover-1217.jpg" target="_blank" rel="noopener">
+            <img src="assets/happy-meal/19-door-handover-1217.jpg" alt="현관문 앞에서 어르신께 반찬 봉투를 전달하는 노란 조끼 차림의 라이더" width="900" height="1200" loading="lazy" />
+          </a>
+          <figcaption>12월 17일 행복한끼 2차 · 어르신 가정 반찬 전달</figcaption>
+        </figure>
+        <figure class="hm-shot hm-shot--tall">
+          <a href="assets/happy-meal/20-porch-handover-1217.jpg" target="_blank" rel="noopener">
+            <img src="assets/happy-meal/20-porch-handover-1217.jpg" alt="집 앞에서 어르신께 반찬 봉투를 건네며 안부를 확인하는 라이더" width="900" height="1200" loading="lazy" />
+          </a>
+          <figcaption>12월 17일 행복한끼 2차 · 반찬 전달 및 안부 확인</figcaption>
+        </figure>
+        <figure class="hm-shot">
+          <a href="assets/happy-meal/21-group-1217.jpg" target="_blank" rel="noopener">
+            <img src="assets/happy-meal/21-group-1217.jpg" alt="대이동 함께라이더 행복한끼 반찬배달 현수막을 들고 함께한 라이더와 관계자들" width="1200" height="773" loading="lazy" />
+          </a>
+          <figcaption>12월 17일 대이동 함께라이더 행복한끼 반찬배달 단체 기념촬영</figcaption>
+        </figure>
         <figure class="hm-shot hm-shot--wide">
           <a href="assets/happy-meal/15-chuseok-chicken-wide.jpg" target="_blank" rel="noopener">
             <img src="assets/happy-meal/15-chuseok-chicken-wide.jpg" alt="추석맞이 이웃돕기로 치킨 30만 원 상당과 라면을 전달하고 함께한 단체사진" width="1200" height="554" loading="lazy" />
@@ -4624,16 +4733,56 @@
       </a>
       <div class="sec-head">
         <h2 class="sec-title">협회 현장 활동 소식</h2>
-        <span class="interest-pill">주요 활동 5건</span>
+        <span class="interest-pill">주요 활동 8건</span>
       </div>
       <div class="grid grid-2" style="margin-bottom: 16px;">
+        <div class="activity-card act-card--photo">
+          <div class="act-body">
+            <div class="act-top">
+              <span class="act-tag">정책 · 간담회</span>
+              <span class="act-date">2026.12.22</span>
+            </div>
+            <p class="act-title">손희권 경북도의원 간담회 및 건의서 전달</p>
+            <p class="act-desc">현장 애로사항 및 이동노동자 관련 건의서를 직접 전달했습니다.</p>
+          </div>
+          <a class="act-photo" href="assets/activities/2026-12-22-son-heegwon.jpg" target="_blank" rel="noopener" aria-label="손희권 경북도의원 간담회 사진 크게 보기">
+            <img src="assets/activities/2026-12-22-son-heegwon.jpg" alt="손희권 경북도의원과 배달라이더협회 관계자가 건의서를 들고 함께한 기념사진" width="756" height="1344" loading="lazy" />
+          </a>
+        </div>
+
+        <div class="activity-card">
+          <div class="act-top">
+            <span class="act-tag">회원 지원</span>
+            <span class="act-date">2026.12.22</span>
+          </div>
+          <p class="act-title">배달 라이더 전용 ‘운행·수입 일지’ 웹 앱 제작·배포</p>
+          <p class="act-desc">플랫폼별 수입·배달 건수·공제(3.3%·산재·고용)·목표·운행 배지를 로그인 없이 내 기기에 무료로 기록하는 웹 앱을 만들어 배포했어요.</p>
+          <a class="act-link" href="https://phdra26.github.io/rider-income-log/" target="_blank" rel="noopener noreferrer" title="운행·수입 일지 — 무료 웹 도구 · 기기 저장">
+            <span class="act-link-ico" aria-hidden="true">🧾</span>
+            <span class="act-link-body">
+              <span class="act-link-title">운행·수입 일지</span>
+              <span class="act-link-url">phdra26.github.io/rider-income-log/</span>
+            </span>
+            <span class="act-link-go" aria-hidden="true">열기 →</span>
+          </a>
+        </div>
+
+        <div class="activity-card">
+          <div class="act-top">
+            <span class="act-tag">봉사 · 나눔</span>
+            <span class="act-date">2026.12.17</span>
+          </div>
+          <p class="act-title">대이동 ‘12월 행복한끼’ 2차 반찬 배달</p>
+          <p class="act-desc">대이동 행정복지센터·지역사회보장협의체·이웃사랑가게와 함께 반찬 배달 및 안부 확인을 마쳤어요.</p>
+        </div>
+
         <div class="activity-card">
           <div class="act-top">
             <span class="act-tag">봉사 · 나눔</span>
             <span class="act-date">2026.12.11</span>
           </div>
           <p class="act-title">대이동 ‘12월 행복한끼’ 1차 반찬 · 연말 선물 배달</p>
-          <p class="act-desc">회원 8명이 대잠 밥플릭스 후원 음식과 대이동 행정복지센터 연말 선물을 취약계층 25가구에 무사고로 전달하고, 사회복지·생활시설 2곳에도 음식을 전하며 안부를 살폈어요. (2차 봉사 12월 17일 예정)</p>
+          <p class="act-desc">회원 8명이 대잠 밥플릭스 후원 음식과 대이동 행정복지센터 연말 선물을 취약계층 25가구에 무사고로 전달하고, 사회복지·생활시설 2곳에도 음식을 전하며 안부를 살폈어요.</p>
         </div>
 
         <div class="activity-card">
@@ -4949,6 +5098,9 @@
                 <li><span class="history-date">12. 11.</span>협회 공식 홈페이지 개설</li>
                 <li><span class="history-date">12. 11.</span>행복한끼 12월 1차 배송 — 회원 8명 참여, 대이동 지역사회보장협의체 위원장·동장 현장 격려, 25가구에 음식과 연말 선물 전달</li>
                 <li><span class="history-date">12. 16.</span>정회원 ‘사고 위로금’ 제도 시행 — 운영위원회 재적 6명 전원 찬성 의결, 연 1회 20만 원 협회 자체 재정 별도 지급</li>
+                <li><span class="history-date">12. 17.</span>행복한끼 12월 2차 반찬 배달 봉사 완료 — 대이동 행정복지센터·지역사회보장협의체·이웃사랑가게와 함께 반찬 전달 및 안부 확인</li>
+                <li><span class="history-date">12. 22.</span>손희권 경북도의원 간담회 개최 및 건의서 전달 — 현장 애로사항 및 이동노동자 관련 건의서 직접 전달</li>
+                <li><span class="history-date">12. 22.</span>배달 라이더 전용 무료 웹 앱 ‘운행·수입 일지’ 제작·배포 — 플랫폼별 수입·공제·목표·배지 기록 및 백업 지원</li>
               </ul>
             </li>
           </ol>
